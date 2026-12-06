@@ -1,0 +1,1291 @@
+<!doctype html>
+<html><head><meta charset="utf8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>أسعار تحاليل RAED LAB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Tajawal:wght@400;500;700;800&amp;display=swap">
+<style>
+/* Layout: a tube-rack filter row above a flat price ledger; the one bold move is the tube glyphs, everything else stays quiet. */
+:root{
+  --font-ui:"Tajawal",system-ui,"Segoe UI",Tahoma,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bg:#F3F6F6;
+  --surface:#FFFFFF;
+  --surface-2:#E9EFEF;
+  --ink:#112428;
+  --ink-2:#3F5559;
+  --ink-3:#5C7176;
+  --line:#D3DEDF;
+  --accent:#0A6C6A;
+  --accent-ink:#FFFFFF;
+  --accent-soft:#D6EEEB;
+  --danger:#B3261E;
+  --danger-soft:#FBE4E1;
+  --warn:#8A5200;
+  --warn-soft:#FBEBCB;
+  --shadow:0 1px 2px rgba(17,36,40,.06),0 12px 32px rgba(17,36,40,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1517;--surface:#152024;--surface-2:#1C2B30;--ink:#E7F0F1;--ink-2:#B1C2C6;--ink-3:#8DA2A7;--line:#263A40;
+    --accent:#4FC1B8;--accent-ink:#062321;--accent-soft:#16393A;--danger:#F2877F;--danger-soft:#3A1F1D;--warn:#E8B655;--warn-soft:#3A2D12;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.5);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1517;--surface:#152024;--surface-2:#1C2B30;--ink:#E7F0F1;--ink-2:#B1C2C6;--ink-3:#8DA2A7;--line:#263A40;
+  --accent:#4FC1B8;--accent-ink:#062321;--accent-soft:#16393A;--danger:#F2877F;--danger-soft:#3A1F1D;--warn:#E8B655;--warn-soft:#3A2D12;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:400 15px/1.6 var(--font-ui);
+  padding-block:20px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+body.has-basket{padding-bottom:150px}
+.wrap{max-width:1080px;margin-inline:auto}
+button,input,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.mark{display:flex;align-items:flex-end;gap:3px;height:44px;padding:0 2px}
+h1{margin:0;font-size:30px;line-height:1.1;font-weight:800;letter-spacing:.03em;text-wrap:balance}
+.sub{margin:2px 0 0;color:var(--ink-2);font-size:14px}
+.facts{display:flex;flex-direction:column;align-items:flex-end;gap:4px;font-size:13px;color:var(--ink-2)}
+.facts b{font:600 14px var(--font-mono);color:var(--ink)}
+.sync{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-3)}
+.sync::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink-3)}
+.sync.ok{color:var(--accent)}.sync.ok::before{background:var(--accent)}
+.sync.warn{color:var(--warn)}.sync.warn::before{background:var(--warn)}
+.contact{margin:0 0 6px;font-size:13px;color:var(--ink-3)}
+.contact span{white-space:nowrap}
+
+/* toolbar */
+.bar{
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);
+}
+.search{position:relative;flex:1 1 280px;min-width:0}
+.search svg{position:absolute;inset-inline-start:12px;top:50%;transform:translateY(-50%);color:var(--ink-3);pointer-events:none}
+.search input{
+  width:100%;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);
+  padding-inline:38px 12px;font-size:15px;
+}
+.search input::placeholder{color:var(--ink-3)}
+select{
+  height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);padding:0 12px;font-size:14px;min-width:0;
+}
+.btn{
+  height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  font-size:14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;white-space:nowrap;
+}
+.btn:hover{border-color:var(--ink-3)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.danger{color:var(--danger);border-color:var(--danger)}
+.btn.danger.armed{background:var(--danger);color:#fff}
+.btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.admin{display:flex;gap:8px;flex-wrap:wrap}
+
+/* filters */
+.sect{margin-top:16px}
+.label{margin:0 0 8px;font-size:12.5px;font-weight:700;color:var(--ink-3);letter-spacing:.04em}
+.rack{display:flex;flex-wrap:wrap;gap:8px}
+.tchip{
+  display:flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border:1px solid var(--line);background:var(--surface);
+  border-radius:12px;cursor:pointer;text-align:start;color:var(--ink);min-width:0;
+}
+.tchip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.tchip .tl b{display:block;font-size:13px;line-height:1.25;font-weight:700}
+.tchip .tl small{display:block;font-size:11.5px;color:var(--ink-3);line-height:1.2}
+.cnt{font:500 12px var(--font-mono);color:var(--ink-2);background:var(--surface-2);border-radius:99px;padding:1px 8px}
+.all-ico{display:flex;gap:2px;align-items:flex-end}
+.letters{display:flex;flex-wrap:wrap;gap:6px}
+.lt{min-width:34px;height:32px;padding:0 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font:600 13px var(--font-mono);cursor:pointer}
+.lt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* list */
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin:18px 0 8px;font-size:13.5px;color:var(--ink-2)}
+.linkbtn{background:none;border:0;color:var(--accent);font-weight:700;font-size:13.5px;cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+.list{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.row,.lhead{
+  display:grid;grid-template-columns:36px 200px minmax(0,1fr) 286px;
+  grid-template-areas:"chk tube info pcell";gap:0 14px;align-items:center;padding:10px 14px;
+}
+.row{border-top:1px solid var(--line);cursor:pointer}
+.row:first-child{border-top:0}
+.row:hover{background:var(--surface-2)}
+.row.sel{background:var(--accent-soft)}
+.editing .row{cursor:default}
+.lhead{background:var(--surface-2);font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.03em;padding-block:8px}
+.c-chk{grid-area:chk;display:flex}
+.c-tube{grid-area:tube;display:flex;align-items:center;gap:10px;min-width:0}
+.c-info{grid-area:info;min-width:0}
+.c-p{grid-area:pcell;display:flex;align-items:center;justify-content:flex-end;gap:8px}
+input[type="checkbox"]{width:20px;height:20px;accent-color:var(--accent);cursor:pointer;margin:0}
+.tn{min-width:0}
+.tn b{display:block;font-size:13px;line-height:1.25;font-weight:700;overflow-wrap:anywhere}
+.tn small{display:block;font-size:11.5px;color:var(--ink-3);line-height:1.25}
+.nm{direction:ltr;text-align:right;font-weight:700;font-size:14.5px;line-height:1.35;overflow-wrap:anywhere}
+.mt{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:4px;font-size:12px;color:var(--ink-3)}
+.code{font:500 12px var(--font-mono);color:var(--accent);background:var(--accent-soft);padding:0 6px;border-radius:5px;direction:ltr}
+.sel .code{background:var(--surface)}
+.badge{font-size:11px;font-weight:700;padding:0 7px;border-radius:99px;background:var(--warn-soft);color:var(--warn)}
+.pv{font:600 17px var(--font-mono);font-variant-numeric:tabular-nums}
+.pu{font-size:12px;color:var(--ink-3)}
+.pnone{font-size:12.5px;color:var(--ink-3);background:var(--surface-2);padding:2px 10px;border-radius:99px}
+.was{font:400 12px var(--font-mono);color:var(--ink-3);text-decoration:line-through}
+.badge.off{background:var(--danger-soft);color:var(--danger)}
+.facts .offc{color:var(--danger)}
+.pna{font-size:12.5px;font-weight:700;color:var(--danger);background:var(--danger-soft);padding:3px 10px;border-radius:99px;white-space:nowrap}
+.row.na .c-tube,.row.na .nm{opacity:.55}
+.row.na .c-tube .gl{filter:grayscale(.55)}
+.row.na .chk{cursor:not-allowed}
+.ib.na.on{background:var(--danger-soft);border-color:var(--danger);color:var(--danger)}
+.ib.na.on:hover{background:var(--danger);border-color:var(--danger);color:#fff}
+.ib.del:hover{border-color:var(--danger);color:var(--danger)}
+.ib.del.armed{background:var(--danger);border-color:var(--danger);color:#fff}
+.pin{display:flex;align-items:center;gap:6px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);padding:0 10px;height:38px}
+.pin input{width:84px;border:0;background:transparent;color:var(--ink);font:600 16px var(--font-mono);text-align:right;direction:ltr;outline:none;min-width:0}
+.pin span{font-size:12px;color:var(--ink-3)}
+.pin:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.ib{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.ib:hover{border-color:var(--accent);color:var(--accent)}
+.empty{padding:40px 16px;text-align:center;color:var(--ink-2)}
+.hiddenbox{margin-bottom:14px;border:1px dashed var(--line);border-radius:12px;padding:10px 14px;background:var(--surface)}
+.hiddenbox .hr{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
+.hiddenbox .hr:first-of-type{border-top:0}
+.hiddenbox .nm{font-weight:500;font-size:13.5px}
+
+/* basket */
+.basket{
+  position:fixed;inset:auto 0 0 0;z-index:20;background:var(--surface);border-top:1px solid var(--line);box-shadow:var(--shadow);
+  padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+}
+.basket .in{max-width:1080px;margin-inline:auto;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.btot{display:flex;flex-direction:column;line-height:1.3}
+.btot small{color:var(--ink-3);font-size:12.5px}
+.btot b{font:600 20px var(--font-mono);font-variant-numeric:tabular-nums}
+.btot em{font-style:normal;font-size:12px;color:var(--warn)}
+.btubes{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 220px;min-width:0}
+.bt{display:inline-flex;align-items:center;gap:6px;padding:3px 10px 3px 8px;border:1px solid var(--line);border-radius:99px;font-size:12.5px;font-weight:600;background:var(--bg)}
+.bacts{display:flex;gap:8px;flex-wrap:wrap}
+.bacts .btn{height:40px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:40;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;
+  padding:max(24px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:rgba(8,20,22,.55)}
+.panel{width:100%;max-width:540px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin-block:auto}
+.panel h2{margin:0 0 16px;font-size:20px;font-weight:800}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;min-width:0}
+.fld label{font-size:13px;font-weight:700;color:var(--ink-2)}
+.fld input,.fld select{height:44px;width:100%;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 12px;font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tsel{display:flex;align-items:center;gap:10px}
+.tsel>span{width:34px;display:flex;justify-content:center;flex:none}
+.err{margin:0 0 12px;padding:8px 12px;border-radius:8px;background:var(--danger-soft);color:var(--danger);font-size:13.5px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.acts .sp{flex:1}
+.nafld{display:flex;align-items:center;gap:9px;margin:0 0 14px;font-size:13.5px;font-weight:700;color:var(--ink-2);cursor:pointer}
+.nafld input{width:19px;height:19px;margin:0;accent-color:var(--danger)}
+
+.toast{position:fixed;inset-inline:0;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;z-index:50;pointer-events:none}
+.toast span{background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:99px;font-size:14px;font-weight:600;box-shadow:var(--shadow);opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.toast.on span{opacity:1;transform:none}
+body.has-basket .toast{bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)}
+
+/* quick price editor */
+.pedit{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap}
+.pedit .pin{padding:0 6px;height:36px;gap:4px}
+.pedit .pin input{width:62px;font-size:15px}
+.pin input[type=number]{-moz-appearance:textfield}
+.pin input::-webkit-outer-spin-button,.pin input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.pedit .ib{width:28px;height:32px;font-size:17px;line-height:1;font-weight:700}
+.pedit .ib.step{color:var(--accent);border-color:var(--accent-soft);background:var(--accent-soft)}
+.pedit .ib.step:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pv.editable{cursor:pointer;border-bottom:1px dashed color-mix(in srgb,var(--accent) 55%,transparent);padding-bottom:1px}
+.pv.editable::after{content:"✎";font:400 11px var(--font-ui);color:var(--accent);opacity:.45;margin-inline-start:5px;vertical-align:2px;transition:opacity .15s}
+.row:hover .pv.editable::after,.pv.editable:focus-visible::after{opacity:1}
+.pnone.editable{cursor:pointer;border:1px dashed var(--accent);color:var(--accent)}
+.row.flash{animation:rowFlash .7s ease}
+@keyframes rowFlash{0%{background:var(--accent-soft)}100%{background:transparent}}
+.admin .file{display:none}
+.editnote{margin:10px 0 0;padding:9px 12px;border:1px dashed var(--accent);border-radius:10px;background:var(--accent-soft);color:var(--ink-2);font-size:13px;line-height:1.5}
+.editnote b{color:var(--accent)}
+.editnote kbd{font:600 11px var(--font-mono);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--ink)}
+
+/* ---------- hero: big colorful typing stage ---------- */
+@property --hero-ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.hero{
+  position:fixed;inset-inline:0;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;
+  display:flex;justify-content:center;pointer-events:none;
+  padding-inline:max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-left,0px));
+}
+body.has-basket .hero{bottom:calc(112px + env(safe-area-inset-bottom,0px))}
+.hero-card{
+  position:relative;width:min(1080px,100%);border-radius:24px;padding:2px;pointer-events:auto;
+  --hc:#0A6C6A;
+  background:conic-gradient(from var(--hero-ang),color-mix(in srgb,var(--hc) 55%,#fff),var(--hc),color-mix(in srgb,var(--hc) 65%,#000),var(--hc),color-mix(in srgb,var(--hc) 55%,#fff));
+  box-shadow:0 22px 70px rgba(17,36,40,.30),0 0 0 1px rgba(255,255,255,.12) inset;
+  animation:heroBorder 6s linear infinite,heroDrop .38s cubic-bezier(.18,.9,.25,1.25);
+}
+@keyframes heroBorder{to{--hero-ang:360deg}}
+@keyframes heroDrop{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+.hero-in{
+  position:relative;overflow:hidden;border-radius:22px;padding:18px 22px 20px;background:var(--surface);
+  background-image:
+    radial-gradient(900px 260px at 12% -10%,color-mix(in srgb,var(--hc) 26%,transparent),transparent 62%),
+    radial-gradient(700px 240px at 90% 120%,color-mix(in srgb,var(--hc) 16%,transparent),transparent 62%);
+}
+.hero-in::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(300px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.34),transparent 65%);
+  opacity:0;transition:opacity .2s;
+}
+.hero-card:hover .hero-in::after{opacity:1}
+.hero-stage{display:flex;align-items:center;gap:20px;direction:ltr;min-width:0}
+.hero-copy{flex:1 1 auto;min-width:0;direction:rtl}
+.hero-tube{
+  position:relative;flex:none;width:150px;height:176px;display:flex;align-items:center;justify-content:center;
+  animation:heroTubeFloat 3.4s ease-in-out infinite;
+}
+.hero-tube .gl{position:relative;z-index:2;height:150px;width:auto;filter:drop-shadow(0 12px 18px color-mix(in srgb,var(--hc) 45%,transparent));transition:transform .22s}
+.hero-tube:hover .gl{transform:scale(1.06) rotate(-2deg)}
+.hero-tube .halo{
+  position:absolute;inset:4%;z-index:1;border-radius:50%;background:radial-gradient(circle,var(--hc),transparent 68%);
+  opacity:.26;filter:blur(14px);animation:heroHalo 2.8s ease-in-out infinite;
+}
+.hero-tube .bub{
+  position:absolute;left:var(--x);bottom:23%;z-index:3;width:var(--s,7px);height:var(--s,7px);border-radius:50%;
+  background:var(--hc);box-shadow:0 0 9px var(--hc);opacity:0;
+  animation:heroBubble var(--d) ease-in var(--dl) infinite;
+}
+@keyframes heroTubeFloat{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-9px) rotate(1.5deg)}}
+@keyframes heroHalo{0%,100%{transform:scale(.9);opacity:.2}50%{transform:scale(1.1);opacity:.36}}
+@keyframes heroBubble{0%{transform:translateY(0) scale(.5);opacity:0}14%{opacity:.8}78%{opacity:.25}100%{transform:translateY(-96px) scale(1.15);opacity:0}}
+.hero-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;min-height:24px;font-size:12.5px;color:var(--ink-3)}
+.hero-top .code{font-size:12px}
+.hero-name{
+  margin:8px 0 12px;font-weight:800;letter-spacing:.005em;line-height:1.16;
+  font-size:clamp(28px,5.4vw,56px);direction:ltr;text-align:left;unicode-bidi:plaintext;
+  overflow-wrap:anywhere;
+}
+.hero-name.long{font-size:clamp(20px,3.2vw,34px)}
+.hero-name .hw{display:inline-block;white-space:nowrap}
+.hero-name .hsp{display:inline-block;width:.34em}
+.hero-name .hl{
+  display:inline-block;white-space:pre;opacity:0;
+  color:hsl(var(--h) 88% 52%);
+  text-shadow:0 3px 0 rgba(17,36,40,.06);
+  transform:translateY(.32em) scale(.72) rotate(-7deg);
+  animation:heroType .4s cubic-bezier(.2,.9,.3,1.5) forwards;
+  animation-delay:calc(var(--i) * 34ms);
+  transition:transform .16s,filter .16s;
+}
+.hero-name.done .hl{animation:none;opacity:1;transform:none}
+.hero-name .hl:hover{transform:translateY(-.14em) scale(1.2);filter:saturate(1.45) brightness(1.08)}
+.hero-name .hl.sp{white-space:pre}
+@keyframes heroType{to{opacity:1;transform:none}}
+.hero-caret{
+  display:inline-block;width:.09em;height:.92em;margin-inline-start:.04em;vertical-align:-.06em;
+  background:linear-gradient(180deg,#f43f5e,#06b6d4);border-radius:2px;animation:heroBlink .8s steps(1) infinite;
+}
+.hero-name.done .hero-caret{display:none}
+@keyframes heroBlink{50%{opacity:0}}
+.hero-foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 16px;margin-top:2px}
+.hero-price{display:flex;align-items:baseline;gap:7px;font:700 clamp(26px,4.4vw,44px)/1 var(--font-mono);font-variant-numeric:tabular-nums}
+.hero-price .cur{font:600 13px var(--font-ui);color:var(--ink-3)}
+.hero-price .free{font:700 clamp(18px,2.6vw,26px)/1 var(--font-ui);color:var(--ink-3)}
+.hero-price .free.off{color:var(--danger)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--ink-3)}
+.hero-meta span{border:1px solid var(--line);border-radius:99px;padding:2px 9px;background:color-mix(in srgb,var(--surface) 65%,transparent)}
+.hero-acts{display:flex;gap:8px}
+.hero-btn{
+  height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  font:700 13px var(--font-ui);cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+}
+.hero-btn:hover{border-color:var(--accent);color:var(--accent)}
+.hero-btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.hero-btn.primary:hover{color:var(--accent-ink);filter:brightness(1.06)}
+.hero-spark{
+  position:absolute;inset-inline-start:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:2px;
+  background:hsl(var(--h) 90% 60%);pointer-events:none;opacity:0;
+  animation:spark .9s ease-out var(--d) forwards;
+}
+@keyframes spark{0%{opacity:0;transform:translateY(6px) scale(.3) rotate(0)}35%{opacity:1}100%{opacity:0;transform:translateY(-26px) scale(1.15) rotate(160deg)}}
+body.has-hero{padding-bottom:240px}
+body.has-hero.has-basket{padding-bottom:330px}
+
+@media (max-width:719px){
+  h1{font-size:25px}
+  .facts{align-items:flex-start}
+  .lhead{display:none}
+  .row{
+    grid-template-columns:28px minmax(0,1fr) auto;
+    grid-template-areas:"chk info pcell" "chk tube tube";gap:8px 10px;padding:12px;align-items:start;
+  }
+  .c-p{flex-direction:column;align-items:flex-end;gap:6px}
+  .two{grid-template-columns:1fr}
+  .admin{width:100%}.admin .btn{flex:1}
+  select{flex:1 1 140px}
+  .bacts{width:100%}.bacts .btn{flex:1}
+  body.has-basket{padding-bottom:230px}
+  .pedit{width:100%;justify-content:flex-end;gap:5px}
+  .pedit .pin input{width:62px}
+  .pedit .ib{width:30px;height:32px}
+  body.editing .row{grid-template-columns:28px minmax(0,1fr);grid-template-areas:"chk info" "chk tube" "chk pcell";align-items:start}
+  body.editing .c-p{align-items:flex-end}
+  .hero{padding-inline:8px}
+  .hero-in{padding:14px 15px 16px}
+  .hero-stage{gap:10px}
+  .hero-tube{width:108px;height:142px}
+  .hero-tube .gl{height:116px}
+  .hero-name{font-size:clamp(22px,6.6vw,34px)}
+  .hero-name.long{font-size:clamp(18px,5.2vw,28px)}
+  .hero-foot{align-items:flex-start}
+  body.has-basket .hero{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+  body.has-hero{padding-bottom:260px}
+  body.has-hero.has-basket{padding-bottom:380px}
+}
+@media (prefers-reduced-motion:reduce){
+  .toast span{transition:none}
+  .hero-card,.hero-tube,.hero-tube .halo{animation:none}
+  .hero-tube .bub{display:none}
+  .hero-name .hl{animation:none;opacity:1;transform:none}
+  .hero-spark{display:none}
+  .hero-caret{display:none}
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mark" id="mark" aria-hidden="true"></div>
+      <div>
+        <h1>RAED LAB</h1>
+        <p class="sub">قائمة أسعار التحاليل الطبية 2025</p>
+      </div>
+    </div>
+    <div class="facts">
+      <span id="facts"></span>
+      <span class="sync" id="sync"></span>
+    </div>
+  </header>
+  <p class="contact">
+    <span>بجوار المنزل المالي، حي الرمال، الوادي</span> ·
+    <span dir="ltr">0 32 13 41 46</span> ·
+    <span dir="ltr">07 70 80 73 08</span>
+  </p>
+
+  <div class="bar">
+    <label class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" placeholder="ابحث بالاسم أو الرمز (TSH, CRP, GLY…)" autocomplete="off" aria-label="بحث">
+    </label>
+    <select id="sort" aria-label="الترتيب">
+      <option value="name-asc">الاسم (A → Z)</option>
+      <option value="name-desc">الاسم (Z → A)</option>
+      <option value="price-asc">السعر: الأقل أولاً</option>
+      <option value="price-desc">السعر: الأعلى أولاً</option>
+      <option value="tube">حسب الأنبوب</option>
+    </select>
+    <div class="admin" id="admin" hidden="">
+      <button class="btn" id="btnEdit" type="button" aria-pressed="false">وضع التعديل</button>
+      <button class="btn primary" id="btnAdd" type="button" hidden="">+ إضافة تحليل</button>
+      <button class="btn primary" id="btnSaveHtml" type="button" hidden="" title="تنزيل ملف HTML جديد بكل الأسعار المعدّلة">حفظ نسخة HTML</button>
+      <button class="btn primary" id="btnPublish" type="button" hidden="" title="إنشاء نسخة جاهزة للنشر في الفروع، بدون زر تعديل الأسعار">نسخة الفروع</button>
+      <button class="btn" id="btnExport" type="button" hidden="" title="حفظ نسخة من كل الأسعار في ملف">تصدير الأسعار</button>
+      <button class="btn" id="btnImport" type="button" hidden="" title="استعادة الأسعار من ملف تصدير">استيراد</button>
+      <input class="file" id="importFile" type="file" accept="application/json,.json" tabindex="-1" aria-hidden="true">
+    </div>
+  </div>
+  <p class="editnote" id="editNote" hidden="">عدّل السعر مباشرة من الصف، أو اضغط على السعر في الوضع العادي. تُحفظ التغييرات فوراً على هذا الجهاز، ولتثبيتها في ملف دائم اضغط <b>«حفظ نسخة HTML»</b>. أيقونة الحذف تُزيل التحليل من القائمة (التحليل المضاف يُحذف نهائياً، والتحليل الأساسي يمكن استعادته من «عرض التحاليل المخفية»). لإنشاء نسخة للعرض في الفروع بدون إمكانية تعديل الأسعار اضغط <b>«نسخة الفروع»</b>. <kbd>Enter</kbd> يحفظ وينتقل للصف التالي، و<kbd>↑</kbd>/<kbd>↓</kbd> يغيّر السعر بـ 50 دج.</p>
+
+  <section class="sect" aria-label="الأنبوب المطلوب">
+    <p class="label">الأنبوب أو الوعاء المطلوب</p>
+    <div class="rack" id="rack"></div>
+  </section>
+  <section class="sect" aria-label="الحرف">
+    <p class="label">الحرف الأول</p>
+    <div class="letters" id="letters"></div>
+  </section>
+
+  <div class="meta">
+    <span id="count"></span>
+    <button class="linkbtn" id="btnHidden" type="button" hidden=""></button>
+  </div>
+  <div id="hiddenBox" class="hiddenbox" hidden=""></div>
+
+  <div class="list" id="listWrap">
+    <div class="lhead" aria-hidden="true">
+      <span style="grid-area:chk"></span>
+      <span style="grid-area:tube">الأنبوب المطلوب</span>
+      <span style="grid-area:info">التحليل</span>
+      <span style="grid-area:pcell;text-align:end">السعر</span>
+    </div>
+    <div id="list"></div>
+  </div>
+
+  <footer>
+    <span dir="ltr">contact.raedlab@gmail.com</span>
+    <span> · الأسعار بالدينار الجزائري (دج)</span>
+  </footer>
+</div>
+
+<div class="basket" id="basket" hidden=""></div>
+<div class="hero" id="hero" hidden="" aria-live="polite"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span></span></div>
+<div class="modal" id="modal" hidden="" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="panel" id="panel"></div></div>
+
+<script>
+(function(){
+"use strict";
+var BASE = [{"id":1,"c":"1","n":"17-Hydroxyprogesterone ( 17-OHP)","s":"17OH","p":1300,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":2,"c":"A","n":"A.C.T.H","s":"ACTH","p":1400,"t":"Tube EDTA","cat":"Hormonologie","src":"Serum/Plasma"},{"id":3,"c":"A","n":"AC ANTI CARDIOLIPINE IgG","s":"CAR IGG","p":2500,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":4,"c":"A","n":"AC ANTI ILOT DE LANGERHANS","s":"ICA","p":3000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":5,"c":"A","n":"AC ANTI-CARDIOLIPINE IGM","s":"CAR IGM","p":2500,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":6,"c":"A","n":"Ac Anti-CMV IgG","s":"IGG CMV","p":1600,"t":"Tube Sec","cat":"Sérologie de la Cytomégalovirus  (CMV)","src":"Serum/Plasma"},{"id":7,"c":"A","n":"Ac Anti-CMV IgM","s":"IGM CMV","p":1600,"t":"Tube Sec","cat":"Sérologie de la Cytomégalovirus  (CMV)","src":"Serum/Plasma"},{"id":8,"c":"A","n":"Ac Anti-GAD","s":"ANTI GAD","p":5000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":9,"c":"A","n":"AC ANTI-RECEPTEUR DE LA TSH","s":"TSI/TRAb","p":4500,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":10,"c":"A","n":"AC ANTI-TRANSGLUTAMINASES IgA","s":"ANTI TRANS IgA","p":2300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":11,"c":"A","n":"Ac Anti-Tyrosine Phosphatase IA2","s":"Ac anti IA2","p":5000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":12,"c":"A","n":"Ac AntiGliadine IgA","s":"ANTI GLIA IgA","p":2300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":13,"c":"A","n":"ACE (antigéne carcino-embryonnaire )","s":"ACE","p":1500,"t":"Tube Hépariné","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":14,"c":"A","n":"ACIDE URIQUE SANGUIN","s":"UA","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":15,"c":"A","n":"ACIDE URIQUE URINAIRE","s":"URATES24H","p":300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":16,"c":"A","n":"ACIDE VALPOIQUE(DEPAKINE)","s":"DEPAKINE","p":1600,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Sérum"},{"id":17,"c":"A","n":"AFP (alpha-foetoproteine)","s":"AFP","p":1100,"t":"Tube Sec","cat":"Marqueurs tumoraux","src":"Sérum"},{"id":18,"c":"A","n":"ALBUMINEMIE","s":"ALB","p":400,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":19,"c":"A","n":"ALDOLASE","s":"ALDO","p":2500,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":20,"c":"A","n":"ALDOSTERONE","s":"ALDOST","p":5200,"t":"Tube EDTA","cat":"Hormonologie","src":"Serum/Plasma"},{"id":21,"c":"A","n":"ALDOSTERONE URINAIRE","s":"Aldosterone Ur","p":4300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":22,"c":"A","n":"ALPHA 1 ANTI TRYPSINE","s":"Alpha 1","p":2000,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":23,"c":"A","n":"AMYLASE","s":"AMY","p":700,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":25,"c":"A","n":"ANTI ANTIGENES ENA SOLUBLES","s":"ENA","p":4600,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":26,"c":"A","n":"ANTI GLIADINE IgG","s":"ANTI GLIA IgG","p":2300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":27,"c":"A","n":"ANTI HERPES SIMPLEX VIRUS IgM","s":"HSV-M","p":1500,"t":"Tube Hépariné","cat":"Immunologie","src":"Sang"},{"id":28,"c":"A","n":"Anti Insuline IAA","s":"IAA","p":3000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":29,"c":"A","n":"ANTI MITOCHONDRIE","s":"MIT","p":3000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma","na":1},{"id":30,"c":"A","n":"ANTI-MUSCLES LISSES","s":"Muscle lisse","p":4800,"t":"Tube Sec","cat":"Analyse","src":"Serum/Plasma"},{"id":31,"c":"A","n":"ANTI-NUCLEAIRE","s":"AAN","p":3400,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":32,"c":"A","n":"ANTI-TRANSGLUTAMINASES IgG","s":"ANTI TRANS IgG","p":2300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":33,"c":"A","n":"Anti-VCA IgM","s":"VCA IgM","p":1600,"t":"Tube Sec","cat":"Sérologie de l'Epstein–Barr virus (EBV)","src":"Serum/Plasma"},{"id":34,"c":"A","n":"Anticorps anti HIV 1+2","s":"HIV Rapide","p":500,"t":"Tube Hépariné","cat":"Sérologie","src":"Serum/Plasma"},{"id":35,"c":"A","n":"Anticorps anti DNA natif","s":"anti DNA","p":2500,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":36,"c":"A","n":"Anticorps anti HAV IgM :","s":"HAV IgM","p":1400,"t":"Tube Hépariné","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":37,"c":"A","n":"Anticorps anti HCV","s":"HCV Rapide","p":500,"t":"Tube Hépariné","cat":"Sérologie","src":"Serum/Plasma"},{"id":38,"c":"A","n":"Anticorps anti phospholipides ( APL)","s":"APL","p":7000,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":39,"c":"A","n":"Anticorps anti ß2 Glycoprotéine1(ß2GP) IgG","s":"GP1 G","p":2500,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":40,"c":"A","n":"Anticorps anti ß2 Glycoprotéine1(ß2GP) IgM","s":"GP1 M","p":2500,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":41,"c":"A","n":"Anticorps Anti Thyroglobuline (Ac anti-TG)","s":"Anti TG","p":1100,"t":"Tube Hépariné","cat":"Immunologie","src":"Serum/Plasma"},{"id":42,"c":"A","n":"Anticorps anti-cellules pariétales","s":"ACP","p":3000,"t":"Tube Sec","cat":"Immuno-hématologie","src":"Sérum"},{"id":43,"c":"A","n":"ANTICORPS ANTI-CHLAMYDIA trachomatis IgG","s":"CHLAM IgG","p":2000,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":44,"c":"A","n":"Anticorps anti-cytoplasme des polynucléaires neutro philes (ANCA)","s":"ANCA","p":4000,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":45,"c":"A","n":"Anticorps anti-endomysium IgA","s":"ENDOMISIUM","p":2700,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":46,"c":"A","n":"Anticorps anti-facteur intrinsèque","s":"FIS IgG","p":3200,"t":"Tube Sec","cat":"Immuno-hématologie","src":"Sérum"},{"id":47,"c":"A","n":"Anticorps Anti-HBe","s":"ACHBE","p":1600,"t":"Tube Hépariné","cat":"Sérologie de l'hépatite virale B","src":"Serum/Plasma"},{"id":48,"c":"A","n":"Anticorps Anti-HBs","s":"Anticorps A-HBS","p":1800,"t":"Tube Sec","cat":"Sérologie de l'hépatite virale B","src":"Serum/Plasma"},{"id":49,"c":"A","n":"Anticorps Anti-HCV","s":"HCV","p":900,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":50,"c":"A","n":"Anticorps anti-muscles lisses (Anti-actine F)","s":"MUSCL","p":4800,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":51,"c":"A","n":"Anticorps anti-myéloperoxydase (MPO)","s":"MPO","p":4800,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":52,"c":"A","n":"Anticorps anti-peptide cycliques citrullinés ( ACCP )","s":"ACCP","p":3000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":53,"c":"A","n":"Anticorps anti-Proteinase 3 (PR3)","s":"PR3","p":4800,"t":"Tube Sec","cat":"Immunologie","src":"Sérum"},{"id":54,"c":"A","n":"Anticorps anti-protéine transporteuse du zinc ZNT8","s":"ZNT8","p":3000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":55,"c":"A","n":"Anticorps anti-saccharomyces cervisiae (ASCA)","s":"ASCA","p":4800,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":56,"c":"A","n":"Anticorps anti-SS-A","s":"SSA","p":1500,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":57,"c":"A","n":"Anticorps Anti-Thyroperoxidase (Anti-TPO)","s":"ATPO","p":1200,"t":"Tube Hépariné","cat":"Immunologie","src":"Serum/Plasma"},{"id":58,"c":"A","n":"Anticorps Anti-Treponema Pallidum (Syphilis)","s":"SYPHILIS rapide","p":600,"t":"Tube Hépariné","cat":"Sérologie","src":"Serum/Plasma"},{"id":59,"c":"A","n":"ANTIGENE CA 125","s":"CA125","p":1600,"t":"Tube Hépariné","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":60,"c":"A","n":"ANTIGENE CA 15-3","s":"CA153","p":1000,"t":"Tube Hépariné","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":61,"c":"A","n":"ANTIGENE CA 19-9","s":"CA19.9","p":1800,"t":"Tube Hépariné","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":62,"c":"A","n":"Antigène HBe","s":"AGHBE","p":1600,"t":"Tube Hépariné","cat":"Sérologie de l'hépatite virale B","src":"Serum/Plasma"},{"id":63,"c":"A","n":"Antigène HBs","s":"HBS","p":700,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":64,"c":"A","n":"ANTISTREPTOLYSINE O (ASLO)","s":"ASLO","p":600,"t":"Tube Hépariné","cat":"Immunologie","src":"Serum/Plasma"},{"id":65,"c":"A","n":"AVIDITE DES IgG ANTI-RUBEOLIQUE","s":"Rub G avidite","p":3400,"t":"Tube Sec","cat":"Sérologie de la Rubéole","src":"Serum/Plasma"},{"id":66,"c":"A","n":"AVIDITE DES IgG ANTI-TOXOPLASMOSE","s":"AVIDITE TOX","p":3400,"t":"Tube Hépariné","cat":"Immunologie","src":"Sang"},{"id":67,"c":"B","n":"BETA 2 MICROGLOBULINE","s":"B2MIC","p":3000,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Sérum"},{"id":68,"c":"B","n":"BILAN LIPIDIQUE","s":"BL","p":900,"t":"Non spécifié","cat":"","src":""},{"id":69,"c":"B","n":"BILAN RENAL","s":"BRA","p":400,"t":"Non spécifié","cat":"","src":""},{"id":70,"c":"B","n":"BILAN THYROIDIEN","s":"BT","p":2300,"t":"Non spécifié","cat":"","src":""},{"id":72,"c":"B","n":"BILANS Posphocalcique","s":"BILANS Posphocal","p":600,"t":"Non spécifié","cat":"","src":""},{"id":73,"c":"B","n":"BILIRUBINE","s":"BILDT","p":500,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":75,"c":"B","n":"BK PAR CULTURE","s":"BK-CULT","p":5000,"t":"Crachoir","cat":"Bactériologie","src":"Expectorations"},{"id":76,"c":"B","n":"BK PAR EXAMEN DIRECT","s":"BK X 1","p":1000,"t":"Crachoir","cat":"Bactériologie","src":"Expectorations"},{"id":77,"c":"B","n":"BK PAR EXAMEN DIRECT SUR TROIS PRELEVEMENTS","s":"BK X 3","p":2800,"t":"Crachoir","cat":"Bactériologie","src":"Expectorations"},{"id":78,"c":"C","n":"C- REACTIVE PROTEINE (CRP)","s":"CRP","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Sang"},{"id":79,"c":"C","n":"CALCIUM SANGUIN","s":"CAL","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":80,"c":"C","n":"Calciurie des 24h","s":"CAL URI 24H","p":400,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":81,"c":"C","n":"CALPROTECTINE FECALE","s":"calprotectine fecale","p":5500,"t":"Pot à Selles","cat":"Immunologie","src":"Selles"},{"id":82,"c":"C","n":"CAPACITE DE FIXATION DU FER (T.I.B.C)","s":"TIBC","p":400,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":83,"c":"C","n":"Carte groupage PVC","s":"Carte PVC","p":150,"t":"Tube EDTA","cat":"Groupage Sanguin","src":"Sang"},{"id":84,"c":"C","n":"Catabolites acides des catécholamines urinaire (VMA et HVA)","s":"VMA + HVA","p":9200,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h","na":1},{"id":85,"c":"C","n":"CERULEOPLASMINE","s":"CER","p":2900,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":86,"c":"C","n":"CH 50(complement hémolythique totale)","s":"CH50","p":2200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma","na":1},{"id":87,"c":"C","n":"CHAINES LEGERE LIBRES KAPPA","s":"kappa","p":4200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":88,"c":"C","n":"CHAINES LEGERE LIBRES KAPPA /LAMBDA URINES","s":"CH L URINES","p":9000,"t":"Flacon Urine 24H","cat":"Immunologie","src":"Urine stérile","na":1},{"id":89,"c":"C","n":"CHAINES LEGERE LIBRES LAMBDA","s":"LAMBDA","p":4200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":90,"c":"C","n":"CHARGE VIRALE C (ARN VHC)","s":"PCR C ARNCQ","p":12000,"t":"Tube EDTA","cat":"Biologie moléculaire","src":"Serum/Plasma"},{"id":91,"c":"C","n":"CHIMIE DES URINES","s":"CHi","p":200,"t":"Pot Urine","cat":"Microbiologie","src":"Urine stérile"},{"id":93,"c":"C","n":"CHOLESTEROL HDL","s":"HDL","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":94,"c":"C","n":"CHOLESTEROL LDL","s":"LDL","p":0,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":95,"c":"C","n":"CHOLESTEROL TOTAL","s":"CHOL","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":96,"c":"C","n":"CHROMATOGRAPHI DES ACIDES AMINES PLASMATIQUES","s":"AAS","p":29000,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma","na":1},{"id":98,"c":"C","n":"COEFFICIENT DE SATURATION DE LA SEDIROPHYLLINE","s":"CS","p":100,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":99,"c":"C","n":"Copro-parasitologie des selles","s":"COPROP KOP","p":400,"t":"Pot à Selles","cat":"Microbiologie","src":"Selles"},{"id":100,"c":"C","n":"COPROCULTURE + COPROPARASITOLOGIE DES SELLES","s":"COPRO","p":800,"t":"Pot à Selles","cat":"Microbiologie","src":"Selles"},{"id":101,"c":"C","n":"Cortisol plasmatique matinal","s":"CORTISOL","p":1300,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":102,"c":"C","n":"CREATININE SANGUINE","s":"CREA","p":200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":103,"c":"C","n":"CREATININE URINAIRE DE 24h","s":"CRéA UR 24","p":300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":105,"c":"C","n":"CRYPTOCOCCIQUE ANTIGENE","s":"CRYPTO Ag","p":3800,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":106,"c":"C","n":"Créatinine Phospho-Kinase CPK","s":"CPK","p":600,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":107,"c":"C","n":"CUIVRE SANGUIN","s":"CUIVRE","p":2500,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":108,"c":"D","n":"D-DIMERES","s":"DEX2","p":2700,"t":"Tube Citrate","cat":"Hémostase","src":"Serum/Plasma"},{"id":109,"c":"D","n":"DELTA 4 ANDROSTENDIONE","s":"D4","p":2200,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":110,"c":"D","n":"DEPISTAGE DU PALUDISME","s":"GOUTTE EPAISSE (PALUDISME)","p":1500,"t":"Tube EDTA","cat":"Cyto-Microbiologie","src":"Sang"},{"id":111,"c":"D","n":"DOSAGE DE L'HAPTOGLOBINE","s":"HAPTOGLOBINE","p":1600,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":112,"c":"D","n":"DOSAGE DES IGA TOTALES","s":"IGAtTOT","p":1200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":113,"c":"D","n":"DOSAGE DES IgE TOTALES","s":"IGE","p":1200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":114,"c":"D","n":"DOSAGE DES IgG SERIQUES","s":"IgG","p":1500,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":115,"c":"D","n":"DOSAGE DES IgG TOTALES","s":"IGG","p":1200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":116,"c":"D","n":"DOSAGE DES IgM TOTALES","s":"IgM","p":1500,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":117,"c":"D","n":"DROGUES DANS LES URINES RECHERCHE","s":"Drug","p":6400,"t":"Flacon Urine 24H","cat":"Toxicologie","src":"Urine stérile"},{"id":118,"c":"D","n":"DÉHYDROÉPIANDROSTÉRONE DHEA-S","s":"DHEA-S","p":1500,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":119,"c":"E","n":"EBV ANTI-EBNA/EA IGG","s":"EBNA IgG","p":1600,"t":"Tube Hépariné","cat":"Immunologie","src":"Sang"},{"id":120,"c":"E","n":"EBV ANTI-VCA IGG","s":"VCA IgG","p":1600,"t":"Tube Hépariné","cat":"Immunologie","src":"Sang"},{"id":121,"c":"E","n":"ECB DU LIQUIDE CEPHALORACHIDIEN (LCR)","s":"LCR","p":1800,"t":"Autre","cat":"Microbiologie","src":"LCR"},{"id":122,"c":"E","n":"ECB DU PRELEVEMENT VAGINAL","s":"ECB PV","p":1300,"t":"Écouvillon / Flacon Stérile","cat":"Cyto-Microbiologie","src":"Génital"},{"id":123,"c":"E","n":"ELECTROPHORESE DES PROTEINES","s":"EPP","p":1200,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":124,"c":"E","n":"ELECTROPHORESES D'HEMOGLOBINE","s":"EPHB","p":1400,"t":"Tube EDTA","cat":"Hématologie","src":"Sang"},{"id":125,"c":"E","n":"ENZYME DE CONVERSION","s":"ECA","p":1500,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":126,"c":"E","n":"ESTIMATION DE LA CLAIRANCE DE LA CREATININE","s":"CLAIRANCE CREAT","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":127,"c":"E","n":"Etude Cyto-Bactériologique des Urine (ECBU)","s":"ECBU","p":800,"t":"Pot Urine","cat":"Microbiologie","src":"Urine stérile"},{"id":128,"c":"E","n":"EXAMEN CYTOBACTÉRIOLOGIQUE DE PRELEVEMENT","s":"ECB PUS","p":1800,"t":"Écouvillon","cat":"Microbiologie","src":"Pus"},{"id":129,"c":"F","n":"FACTEUR RHUMATOIDE","s":"FR","p":700,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":130,"c":"F","n":"FER SERIQUE","s":"FER SERIQUE","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":131,"c":"F","n":"FERRITINEMIE","s":"FERRI","p":800,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":132,"c":"F","n":"FIBRINOGENE","s":"FIB","p":300,"t":"Tube Citrate","cat":"Hémostase","src":"Serum/Plasma"},{"id":133,"c":"F","n":"FNS : NUMERATION-FORMULE SANGUINE","s":"FNS","p":500,"t":"Tube EDTA","cat":"Hématologie","src":"Sang"},{"id":134,"c":"F","n":"FOB (HEMOCULT) RECHERCHE DE SANG DANS LES SELLES","s":"FOB","p":900,"t":"Pot à Selles","cat":"Microbiologie","src":"Selles"},{"id":135,"c":"F","n":"FOLATE (Vitamine B9)","s":"b9","p":1700,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":136,"c":"F","n":"FRACTION C3 DU COMPLEMENT","s":"C3","p":1300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":137,"c":"F","n":"FRACTION C4 DU COMPLEMENT","s":"C4","p":1300,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":138,"c":"F","n":"FROTTIS SANGUIN COLORÉ AU MGG","s":"FS","p":800,"t":"Tube EDTA","cat":"Hématologie","src":"Sang"},{"id":139,"c":"F","n":"FROTTIS SERVICOVAGINALE","s":"FCV","p":3500,"t":"Écouvillon","cat":"Cyto-Microbiologie","src":"Génital"},{"id":140,"c":"F","n":"FRUCTOSAMINE","s":"FRUC","p":600,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Sang"},{"id":141,"c":"F","n":"FSH","s":"FSH","p":800,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":142,"c":"F","n":"FT3","s":"FT3","p":700,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":143,"c":"F","n":"FT4","s":"FT4","p":800,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":144,"c":"G","n":"Gamma Glutamyl Transférase ( Enzyme sérique )","s":"GGT","p":400,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":145,"c":"G","n":"GLUCOSE-6-PHOSPHATE DESHYDROGENASE (G6-PDH)","s":"G6PD","p":3000,"t":"Tube EDTA","cat":"Biochimie sanguine","src":"Serum/Plasma","na":1},{"id":146,"c":"G","n":"GLUCOSURIE","s":"GLU","p":200,"t":"Pot Urine","cat":"Microbiologie","src":"Urine stérile"},{"id":147,"c":"G","n":"GLYCEMIE (occasionnelle)","s":"GLY","p":200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":148,"c":"G","n":"GLYCEMIE A JEUN","s":"GLY","p":200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":149,"c":"G","n":"Glycémie post-prondiale","s":"GPP","p":200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":150,"c":"G","n":"GROUPAGE PHENOTYPE","s":"GPH","p":2500,"t":"Tube EDTA","cat":"Groupage Sanguin","src":"Sang"},{"id":151,"c":"G","n":"GROUPAGE SANGUIN","s":"GROUPE SANGUIN","p":300,"t":"Tube EDTA","cat":"Biochimie sanguine","src":"Sang"},{"id":152,"c":"H","n":"HbA1C (Hémoglobine glyquée)","s":"HBA1C","p":800,"t":"Tube EDTA","cat":"Biochimie sanguine","src":"Sang"},{"id":153,"c":"H","n":"HBs Antigene","s":"HBS Rapide","p":600,"t":"Tube Hépariné","cat":"Sérologie","src":"Serum/Plasma"},{"id":154,"c":"H","n":"HCG / BETA-HCG Plasmatique","s":"BHCG","p":1000,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":155,"c":"H","n":"HELICOBACTER PYLORI : Recherche Antigène dans les selles","s":"HP Antigène","p":2800,"t":"Pot à Selles","cat":"Sérologie inféctieuse","src":"Selles"},{"id":156,"c":"H","n":"HELICOBACTER PYLORI : Sérologie IgG","s":"HP IgG","p":1500,"t":"Tube Hépariné","cat":"Sérologie inféctieuse","src":"Sang"},{"id":157,"c":"H","n":"HEMOCULTURE","s":"HMC","p":1800,"t":"Autre","cat":"Microbiologie","src":"Sang"},{"id":158,"c":"H","n":"HEPATITE A ANTI HAV TOTALES","s":"HAV TOT","p":2200,"t":"Tube Hépariné","cat":"Sérologie inféctieuse","src":"Sang"},{"id":159,"c":"H","n":"HEPATITE B ANTI HBC IgM","s":"HBC IgM","p":2000,"t":"Tube Hépariné","cat":"Sérologie de l'hépatite virale B","src":"Sang"},{"id":160,"c":"H","n":"HEPATITE B ANTI HBC TOTALES","s":"AHBCT","p":2000,"t":"Tube Hépariné","cat":"Sérologie de l'hépatite virale B","src":"Sang"},{"id":161,"c":"H","n":"HEPATITE B CHARGE VIRALE PCR","s":"PCR B","p":12000,"t":"Tube EDTA","cat":"Biologie moléculaire","src":"Sang"},{"id":162,"c":"H","n":"HEPATITE C CHARGE VIRALE PCR","s":"PCR C","p":12000,"t":"Tube EDTA","cat":"Biologie moléculaire","src":"Sang"},{"id":163,"c":"H","n":"HIV CHARGE VIRALE","s":"ARN HIV","p":12000,"t":"Tube EDTA","cat":"Biologie moléculaire","src":"Sang"},{"id":164,"c":"H","n":"HLA B27","s":"HLA B27","p":7700,"t":"Tube EDTA","cat":"Immunologie","src":"Sang"},{"id":165,"c":"H","n":"HORMONE ANTI MULLERIENNE (AMH)","s":"AMH","p":5500,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":166,"c":"H","n":"HORMONE DE CROISSANCE","s":"GH","p":1500,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":167,"c":"H","n":"Hormone ParaThyroïdienne PTH-Intact","s":"PTH","p":1500,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":168,"c":"H","n":"HYPERGLYCEMIE PROVOQUEE PAR VOIE ORALE (HGPO)","s":"HGPO femme enceinte","p":700,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":169,"c":"H","n":"HYPERGLYCEMIE PROVOQUEE PAR VOIE ORALE PROLONGE (HGPO)","s":"HGPO-4 H","p":1200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":170,"c":"H","n":"HÉMATIES - LEUCOCYTES PAR MINUTE (HLM)","s":"COMPTE D'ADDIS HLM","p":1000,"t":"Pot Urine","cat":"Cyto-Micro-Biologie","src":"Urine stérile","na":1},{"id":171,"c":"I","n":"IGE SPECIFIQUE (LAIT DE VACHE)","s":"VACHE","p":5000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":172,"c":"I","n":"IGE SPECIFIQUES PANAL ALIMENTAIRE","s":"IgE ALIM","p":4200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":173,"c":"I","n":"IGE SPECIFIQUES PANAL PEDIATRIQUE","s":"IgE PED","p":5000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":174,"c":"I","n":"IGE SPECIFIQUES Panel Respiratoires","s":"IGE RESP","p":4200,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":175,"c":"I","n":"IgM TOTALES","s":"IgMS","p":1200,"t":"Tube Hépariné","cat":"Analyse","src":"Sang"},{"id":176,"c":"I","n":"IMMUNOTYPAGE","s":"IMEPP","p":6500,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":177,"c":"I","n":"INHIBINE B","s":"INHIBINE","p":6600,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":178,"c":"I","n":"INSULINE","s":"INSUL","p":1500,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":179,"c":"I","n":"Interferon-Gamma Release Assays IGRA (QUANTIFERON) :","s":"Quantiferon","p":15000,"t":"Tube Hépariné","cat":"Immunologie","src":"Serum/Plasma"},{"id":180,"c":"I","n":"IONOGRAMME SANGUIN","s":"IONOGRAMME","p":700,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":181,"c":"I","n":"IONOGRAMME URINAIRE","s":"IONO 24H","p":700,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine stérile"},{"id":182,"c":"L","n":"LDH","s":"LDH","p":600,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":183,"c":"L","n":"LEISHMANIOSE SEROLOGIE","s":"LEISHMANIOSE","p":1600,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":184,"c":"L","n":"LH","s":"LH","p":800,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":185,"c":"L","n":"LIPASE","s":"LIPASE LPS","p":1200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":186,"c":"M","n":"MAGNESIUM SANGUIN","s":"MG","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":187,"c":"M","n":"MAGNESIUM URINAIRE","s":"MG24h","p":300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":188,"c":"M","n":"MESURE DE LA CLAIRANCE DE LA CREATININE","s":"UV/P","p":500,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine non stérile"},{"id":189,"c":"M","n":"MICRO ALBUMINURIE DES 24H","s":"MALB 24H","p":800,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":190,"c":"M","n":"Mutation de Leiden de Facteur V","s":"F5L","p":5800,"t":"Tube EDTA","cat":"Hémostase","src":"Sang","na":1},{"id":191,"c":"M","n":"MYCOPLASME SEROLOGIE","s":"semyc","p":3200,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":192,"c":"N","n":"NT-PRO BNP","s":"BNP","p":6000,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":193,"c":"O","n":"OESTRADIOL E2","s":"E2","p":800,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":194,"c":"P","n":"PEPTIDE C","s":"PEPTIDE C","p":3100,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":195,"c":"P","n":"PEPTIDE C TEST DYNAMIQUE","s":"PC HGPO","p":7000,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":196,"c":"P","n":"PHOSPHATASES ALCALINES","s":"PAL","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":197,"c":"P","n":"PHOSPHORE SANGUIN","s":"PHOS","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":198,"c":"P","n":"PHOSPHORE URINAIRE DE 24h","s":"PU24H","p":300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":200,"c":"P","n":"PROCALCITONINE","s":"PCT","p":2400,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":201,"c":"P","n":"PROFILE HEPATIQUE : PANAL HEPATOPATIHIE AUTO IMMUNE","s":"Profil hépatique","p":8000,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":202,"c":"P","n":"PROGESTERONE","s":"PRG","p":900,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":203,"c":"P","n":"PROLACTINE","s":"PRL","p":900,"t":"Tube Hépariné","cat":"Hormonologie","src":"Sang"},{"id":204,"c":"P","n":"PROLACTINE DEUX TEMPS","s":"PRL","p":1600,"t":"Tube Hépariné","cat":"Hormonologie","src":"Sang"},{"id":205,"c":"P","n":"PROTEINURIE DE 24 H","s":"PROT24H","p":400,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":206,"c":"P","n":"PROTIDES TOTAUX","s":"PRT","p":300,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":207,"c":"P","n":"PSA LIBRE","s":"PSA L","p":1100,"t":"Tube Sec","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":208,"c":"P","n":"PSA TOTAL","s":"PSAT","p":1000,"t":"Tube Sec","cat":"Marqueurs tumoraux","src":"Serum/Plasma"},{"id":209,"c":"R","n":"RAPPORT CALCIURIE/CREATININURIE SUR UN PRELEVEMENT","s":"CA/CRéa","p":800,"t":"Non spécifié","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":210,"c":"R","n":"Rapport Protéine/Créatinine urinaire sur un prélèvement :","s":"RAC","p":1100,"t":"Non spécifié","cat":"Biochimie urinaire","src":"Urine stérile"},{"id":211,"c":"R","n":"Recherche de Mycobacterium tuberculosis (BK) par PCR","s":"BK PCR","p":5000,"t":"Crachoir","cat":"Bactériologie","src":"Expectorations"},{"id":212,"c":"R","n":"RECHERCHE DE SPERME DANS LES URINES","s":"SPUR","p":1500,"t":"Pot à Sperme","cat":"Cyto-Micro-Biologie","src":"Sérum/Plasma^Unité de produit sanguin"},{"id":213,"c":"R","n":"RECHERCHE DES AGGLUTININES IRREGULIERES RAI","s":"RAI COOMBS","p":4200,"t":"Tube Hépariné","cat":"Immuno-hématologie","src":"Serum/Plasma"},{"id":214,"c":"R","n":"RECHERCHE DES MYCOPLASMES UROGENITAUX PAR CULTURE","s":"MYC V","p":2200,"t":"Écouvillon / Flacon Stérile","cat":"Cyto-Microbiologie","src":"Génital"},{"id":215,"c":"R","n":"RECHERCHE D‘ANTIGENE CHLAMYDIA TRACHOMATIS","s":"CHL V","p":1200,"t":"Écouvillon / Flacon Stérile","cat":"Cyto-Microbiologie","src":"Génital"},{"id":216,"c":"R","n":"RENINE DEBOUT","s":"RENINE","p":4800,"t":"Tube EDTA","cat":"Hormonologie","src":"Plasma"},{"id":217,"c":"R","n":"ROUGEOLE SEROLOGIE (IgM + IgG)","s":"ROUGEOLE","p":6000,"t":"Tube Hépariné","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":218,"c":"R","n":"RT-PCR SARS COV-2","s":"PCR COV","p":7000,"t":"Écouvillon","cat":"Cyto-Micro-Biologie","src":"Nez","na":1},{"id":219,"c":"R","n":"RUBEOLE IgG","s":"RUBG","p":800,"t":"Tube Hépariné","cat":"Sérologie de la Rubéole","src":"Serum/Plasma"},{"id":220,"c":"R","n":"RUBEOLE IgM","s":"RUBM","p":800,"t":"Tube Sec","cat":"Sérologie de la Rubéole","src":"Serum/Plasma"},{"id":221,"c":"S","n":"SCOTCH TEST (RECHERCHE DE PARASITES INTESTINAUX)","s":"SCOTCH","p":500,"t":"Autre","cat":"Cyto-Micro-Biologie","src":"Liquide biologique"},{"id":222,"c":"S","n":"SEROLOGIE CHLAMYDIA IgA","s":"CHLAM IgA","p":2000,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":223,"c":"S","n":"SEROLOGIE CHLAMYDIA IgM","s":"Chlam IgM","p":2000,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":224,"c":"S","n":"SEROLOGIE COVID-19","s":"COV S","p":2400,"t":"Tube Hépariné","cat":"Sérologie inféctieuse","src":"Serum/Plasma","na":1},{"id":225,"c":"S","n":"SEROLOGIE DE LA BRUCELLOSE","s":"bruc","p":1200,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":226,"c":"S","n":"SEROLOGIE DE LA MALADIE COELIAQUE","s":"coeliaque","p":7600,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":227,"c":"S","n":"SEROLOGIE HIV","s":"HIV","p":900,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":228,"c":"S","n":"SEROLOGIE HYDATIDOSE","s":"HYDATIDOSE","p":2000,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":229,"c":"S","n":"SOMATOMEDINE C (IGF-1)","s":"IGF1","p":2700,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":230,"c":"S","n":"SPERMOCULTURE","s":"SPERMOCULTURE","p":700,"t":"Écouvillon / Flacon Stérile","cat":"Cyto-Microbiologie","src":"Génital"},{"id":231,"c":"S","n":"SPERMOGRAMME ET SPERMOCYTOGRAMME :","s":"SPG","p":2800,"t":"Écouvillon / Flacon Stérile","cat":"SPERMOGRAMME ET SPERMOCYTOGRAMME :","src":"Génital"},{"id":232,"c":"S","n":"Sérodiagnostic de Widal et Félix","s":"WIDAL","p":1000,"t":"Tube Sec","cat":"Sérologie","src":"Serum/Plasma"},{"id":233,"c":"S","n":"Sérologie Herpes Simplex Virus HSV 1 IgG","s":"HSV G","p":1500,"t":"Tube Sec","cat":"Sérologie de l'Herpes Simplex Virus","src":"Serum/Plasma"},{"id":234,"c":"T","n":"Taux de prothrombine","s":"TP/INR SSINTROM","p":300,"t":"Tube Citrate","cat":"Hémostase","src":"Serum/Plasma"},{"id":235,"c":"T","n":"Taux de prothrombine (TP)","s":"TP","p":300,"t":"Tube Citrate","cat":"Hémostase","src":"Serum/Plasma"},{"id":236,"c":"T","n":"TAUX DE RETICULOCYTES","s":"RETICULOCYTES","p":400,"t":"Tube EDTA","cat":"Hématologie","src":"Sang"},{"id":237,"c":"T","n":"TEMPS DE CEPHALINE KAOLIN","s":"TCK","p":300,"t":"Tube Citrate","cat":"Hémostase","src":"Serum/Plasma"},{"id":238,"c":"T","n":"TEST ANTIGÈNIQUE SARS-CoV2","s":"AG COVID2","p":1600,"t":"Écouvillon","cat":"Sérologie inféctieuse","src":"Nez/Trachée"},{"id":239,"c":"T","n":"TEST DE COOMBS DIRECT","s":"COD","p":600,"t":"Tube EDTA","cat":"Immuno-hématologie","src":"Sang"},{"id":240,"c":"T","n":"TEST DE MONONUCLEOSE INFECTIEUSE M.N.I","s":"MNI","p":900,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Sérum"},{"id":241,"c":"T","n":"Test de WALER ROSE","s":"WR","p":400,"t":"Tube Sec","cat":"Immunologie","src":"Serum/Plasma"},{"id":242,"c":"T","n":"TESTOSTERONE Libre","s":"TEST -Libre","p":2200,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":243,"c":"T","n":"TESTOSTERONE totale","s":"TEST","p":1300,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":244,"c":"T","n":"THYROCALCITONINE","s":"TCT","p":1800,"t":"Tube Sec","cat":"Hormonologie","src":"Sérum"},{"id":245,"c":"T","n":"THYROGLOBULINE","s":"TG","p":1400,"t":"Tube Sec","cat":"Hormonologie","src":"Serum/Plasma"},{"id":246,"c":"T","n":"TOXOPLASMOSE IgG","s":"TOXG","p":800,"t":"Tube Hépariné","cat":"Sérologie de la Toxoplasmose","src":"Serum/Plasma"},{"id":247,"c":"T","n":"TOXOPLASMOSE IgM","s":"TOXM","p":800,"t":"Tube Sec","cat":"Sérologie de la Toxoplasmose","src":"Serum/Plasma"},{"id":248,"c":"T","n":"TRANSAMINASES SERIQUES ASAT/ALAT","s":"GOT /GPT","p":400,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":249,"c":"T","n":"TRANSFERRINE","s":"transferrine","p":1200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":250,"c":"T","n":"Treponema Pallidum Hemagglutination Assay T.P.H.A","s":"TPHA","p":800,"t":"Tube Sec","cat":"Sérologie de la Syphilis","src":"Serum/Plasma"},{"id":251,"c":"T","n":"Triglycerides","s":"TRIG","p":300,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":252,"c":"T","n":"TROPONIN Ultra Sensible","s":"TRPuS HS","p":2000,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":253,"c":"T","n":"TSHus","s":"TSH","p":800,"t":"Tube Hépariné","cat":"Hormonologie","src":"Serum/Plasma"},{"id":254,"c":"U","n":"UREE SANGUINE","s":"UREE","p":200,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":255,"c":"U","n":"UREE URINAIRE 24h","s":"UREE URINAIRE","p":300,"t":"Flacon Urine 24H","cat":"Biochimie urinaire","src":"Urine de 24h"},{"id":257,"c":"V","n":"VARICELLE ZONA (IGG-IGM)","s":"Varicelle zona","p":9200,"t":"Tube Sec","cat":"Sérologie inféctieuse","src":"Serum/Plasma"},{"id":258,"c":"V","n":"VITAMINE B 12","s":"vit b12","p":1600,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":259,"c":"V","n":"VITAMINE D2/D3 : 25 HYDROXY VITAMINE D","s":"VITAMINE D","p":2600,"t":"Tube Sec","cat":"Biochimie sanguine","src":"Serum/Plasma"},{"id":260,"c":"V","n":"vitamine E","s":"vit E","p":6500,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Plasma","na":1},{"id":261,"c":"V","n":"VITESSE DE SEDIMENTATION (V.S)","s":"VS","p":300,"t":"Tube EDTA","cat":"Bilan inflammatoire","src":"Sang"},{"id":262,"c":"Z","n":"ZINC","s":"ZN","p":4500,"t":"Tube Hépariné","cat":"Biochimie sanguine","src":"Plasma","na":1}];
+
+var BUILD = "pub-mxbne3pd";
+var PUBLIC = true;
+var FIELDS = ["n","s","p","t","c","cat","src"];
+var TUBES = {
+  "Tube Sec":{ar:"أنبوب جاف",hint:"غطاء أحمر",color:"#C41E3A",gel:"#E8B923",shape:"tube"},
+  "Tube Hépariné":{ar:"أنبوب هيبارين",hint:"غطاء أخضر",color:"#2E8B57",shape:"tube"},
+  "Tube EDTA":{ar:"أنبوب EDTA",hint:"غطاء بنفسجي",color:"#8B008B",shape:"tube"},
+  "Tube Citrate":{ar:"أنبوب سيترات",hint:"غطاء أزرق",color:"#1E90FF",shape:"tube"},
+  "Flacon Urine 24H":{ar:"قارورة بول 24 ساعة",hint:"جمع 24 ساعة",color:"#E0B000",shape:"bottle"},
+  "Pot Urine":{ar:"وعاء بول",hint:"عينة واحدة",color:"#333333",shape:"pot"},
+  "Pot à Selles":{ar:"وعاء براز",hint:"",color:"#8B4513",shape:"pot"},
+  "Écouvillon":{ar:"مسحة",hint:"",color:"#FF8C00",shape:"swab"},
+  "Écouvillon / Flacon Stérile":{ar:"مسحة / قارورة معقمة",hint:"",color:"#FF6347",shape:"swab"},
+  "Crachoir":{ar:"وعاء بصاق",hint:"",color:"#008B8B",shape:"pot"},
+  "Pot à Sperme":{ar:"وعاء مني",hint:"",color:"#808080",shape:"pot"},
+  "Autre":{ar:"أخرى",hint:"",color:"#808080",shape:"pot"},
+  "Non spécifié":{ar:"غير محدد",hint:"",color:"#9CA3AF",shape:"pot"}
+};
+var TUBE_KEYS = Object.keys(TUBES);
+
+var S = {
+  ov:{}, all:[], hidden:[], q:"", tube:"all", letter:"all", sort:"name-asc",
+  sel:new Set(), edit:false, canEdit:false, db:null, synced:false, slow:false, local:false,
+  showHidden:false, pending:false, m:null, confirmClear:false, holdUntil:0, holdTimer:0, delKey:null, delTimer:0
+};
+var $ = function(id){return document.getElementById(id);};
+var el = {
+  mark:$("mark"),facts:$("facts"),sync:$("sync"),q:$("q"),sort:$("sort"),admin:$("admin"),btnEdit:$("btnEdit"),btnAdd:$("btnAdd"),
+  btnExport:$("btnExport"),btnImport:$("btnImport"),importFile:$("importFile"),btnSaveHtml:$("btnSaveHtml"),btnPublish:$("btnPublish"),editNote:$("editNote"),
+  rack:$("rack"),letters:$("letters"),count:$("count"),btnHidden:$("btnHidden"),hiddenBox:$("hiddenBox"),list:$("list"),listWrap:$("listWrap"),
+  basket:$("basket"),hero:$("hero"),toast:$("toast"),modal:$("modal"),panel:$("panel")
+};
+
+/* ---------- helpers ---------- */
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function fmt(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g," ");}
+function norm(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();}
+function firstLetter(n){var m=norm(n).match(/[a-z0-9]/);return m?m[0].toUpperCase():"#";}
+function tubeMeta(n){return TUBES[n]||{ar:n||"غير محدد",hint:"",color:"#9CA3AF",shape:"pot"};}
+function tubeOrder(n){var i=TUBE_KEYS.indexOf(n);return i<0?99:i;}
+var coll = new Intl.Collator("fr",{sensitivity:"base",numeric:true});
+var toastTimer=null;
+function toast(msg){
+  el.toast.firstElementChild.textContent=msg;el.toast.classList.add("on");
+  clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.toast.classList.remove("on");},2400);
+}
+
+/* ---------- tube glyphs ---------- */
+function glyph(name,h){
+  h=h||34;var m=tubeMeta(name),c=m.color,ln="var(--ink-3)",fill="var(--surface-2)";
+  var vb,w,body;
+  if(m.shape==="tube"){
+    vb="0 0 20 40";w=h*0.5;
+    body='<path d="M5.5 9V30a4.5 4.5 0 0 0 9 0V9Z" fill="'+fill+'"/>'+
+      '<path d="M5.5 20V30a4.5 4.5 0 0 0 9 0V20Z" fill="'+c+'" opacity=".32"/>'+
+      (m.gel?'<path d="M5.5 27V30a4.5 4.5 0 0 0 9 0V27Z" fill="'+m.gel+'"/>':'')+
+      '<path d="M5.5 9V30a4.5 4.5 0 0 0 9 0V9" fill="none" stroke="'+ln+'" stroke-width="1.2"/>'+
+      '<rect x="4" y="2" width="12" height="8" rx="2" fill="'+c+'"/>';
+  }else if(m.shape==="bottle"){
+    vb="0 0 26 40";w=h*0.65;
+    body='<path d="M8 8h10v3l4.5 4.5V35a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3V15.5L8 11Z" fill="'+fill+'" stroke="'+ln+'" stroke-width="1.2"/>'+
+      '<path d="M3.5 26h19v9a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3Z" fill="'+c+'" opacity=".35"/>'+
+      '<rect x="7" y="2" width="12" height="7" rx="2" fill="'+c+'"/>';
+  }else if(m.shape==="swab"){
+    vb="0 0 14 40";w=h*0.35;
+    body='<rect x="6" y="2" width="2" height="28" rx="1" fill="'+ln+'"/>'+
+      '<rect x="3" y="2" width="8" height="5" rx="2" fill="'+c+'"/>'+
+      '<ellipse cx="7" cy="33" rx="3.6" ry="5" fill="'+c+'"/>';
+  }else{
+    vb="0 0 30 30";w=h*0.95;
+    body='<path d="M5 9h20l-1.6 17a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8Z" fill="'+fill+'" stroke="'+ln+'" stroke-width="1.2"/>'+
+      '<path d="M5.7 18h18.6l-.9 8a2 2 0 0 1-2 1.8H8.6a2 2 0 0 1-2-1.8Z" fill="'+c+'" opacity=".32"/>'+
+      '<rect x="3.5" y="3" width="23" height="6" rx="2" fill="'+c+'" stroke="var(--line)" stroke-width=".8"/>';
+    if(h<=34){w=h;}
+  }
+  return '<svg class="gl" width="'+Math.round(w)+'" height="'+h+'" viewBox="'+vb+'" aria-hidden="true">'+body+'</svg>';
+}
+
+/* ---------- prefs (per-viewer convenience only) ---------- */
+function loadPrefs(){
+  try{
+    var r=JSON.parse(localStorage.getItem("raedlab.v1")||"{}");
+    if(Array.isArray(r.sel))S.sel=new Set(r.sel);
+    S.edit=!!r.edit;
+  }catch(e){}
+}
+function savePrefs(){
+  if(PUBLIC)return;
+  try{localStorage.setItem("raedlab.v1",JSON.stringify({sel:Array.from(S.sel),edit:S.edit}));}catch(e){}
+}
+
+/* ---------- local database: keeps prices editable even when the file is opened directly ---------- */
+function makeLocalDB(){
+  var KEY="raedlab.db."+BUILD, mem=null, listeners=[];
+  function read(){
+    try{var txt=localStorage.getItem(KEY);return txt?JSON.parse(txt):{};}
+    catch(e){return mem||{};}
+  }
+  function write(o){
+    mem=o;
+    try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}
+  }
+  function snap(o){
+    return {docs:Object.keys(o).map(function(k){return {id:k,data:function(){return o[k];}};}),metadata:{fromCache:false}};
+  }
+  function emit(){
+    var o=read();
+    listeners.slice().forEach(function(fn){try{fn(snap(o));}catch(e){}});
+  }
+  return {
+    collection:function(){
+      return {
+        doc:function(id){
+          return {
+            set:function(data){var o=read();o[id]=data;write(o);emit();return Promise.resolve();},
+            delete:function(){var o=read();if(o[id]!==undefined){delete o[id];write(o);emit();}return Promise.resolve();}
+          };
+        },
+        onSnapshot:function(cb){
+          listeners.push(cb);
+          setTimeout(function(){if(listeners.indexOf(cb)<0)return;try{cb(snap(read()));}catch(e){}},0);
+          return function(){var i=listeners.indexOf(cb);if(i>=0)listeners.splice(i,1);};
+        }
+      };
+    }
+  };
+}
+
+/* ---------- data merge ---------- */
+function buildTests(){
+  var out=[],hid=[];
+  BASE.forEach(function(b){
+    var o=S.ov["b"+b.id];
+    var t={id:b.id,key:"b"+b.id,c:b.c,n:b.n,s:b.s,p:b.p,t:b.t,cat:b.cat,src:b.src,na:!!b.na,base:b,edited:false,custom:false};
+    if(o){
+      FIELDS.forEach(function(f){if(o[f]!==undefined)t[f]=o[f];});
+      if(o.na!==undefined)t.na=!!o.na;
+      t.edited=FIELDS.some(function(f){return o[f]!==undefined&&o[f]!==b[f];});
+      if(o.hidden){hid.push(t);return;}
+    }
+    out.push(t);
+  });
+  Object.keys(S.ov).forEach(function(k){
+    var o=S.ov[k];
+    if(!o||o.kind!=="custom"||!o.n)return;
+    out.push({id:k,key:k,c:o.c||firstLetter(o.n),n:String(o.n),s:o.s||"",p:+o.p||0,t:o.t||"Non spécifié",cat:o.cat||"",src:o.src||"",na:!!o.na,base:null,edited:false,custom:true});
+  });
+  out.forEach(function(t){t.h=norm([t.n,t.s,t.cat,t.t,tubeMeta(t.t).ar,t.src,t.c].join(" "));});
+  S.all=out;S.hidden=hid;
+}
+
+function view(){
+  var words=norm(S.q.trim()).split(/\s+/).filter(Boolean);
+  var a=S.all.filter(function(t){
+    if(S.tube!=="all"&&t.t!==S.tube)return false;
+    if(S.letter!=="all"&&t.c!==S.letter)return false;
+    for(var i=0;i<words.length;i++){if(t.h.indexOf(words[i])<0)return false;}
+    return true;
+  });
+  var s=S.sort;
+  a.sort(function(x,y){
+    if(s==="name-desc")return coll.compare(y.n,x.n);
+    if(s==="price-asc"){var px=x.p||Infinity,py=y.p||Infinity;return px===py?coll.compare(x.n,y.n):px-py;}
+    if(s==="price-desc"){return (y.p||-1)-(x.p||-1)||coll.compare(x.n,y.n);}
+    if(s==="tube"){return tubeOrder(x.t)-tubeOrder(y.t)||coll.compare(x.n,y.n);}
+    return coll.compare(x.n,y.n);
+  });
+  return a;
+}
+
+/* ---------- render ---------- */
+function renderMark(){el.mark.innerHTML=glyph("Tube Sec",40)+glyph("Tube Hépariné",40)+glyph("Tube EDTA",40)+glyph("Tube Citrate",40);}
+
+function renderFacts(){
+  var kinds={};S.all.forEach(function(t){kinds[t.t]=1;});
+  var chg=S.all.filter(function(t){return t.edited||t.custom;}).length;
+  var off=S.all.filter(function(t){return t.na;}).length;
+  el.facts.innerHTML='<b>'+S.all.length+'</b> تحليل · <b>'+Object.keys(kinds).length+'</b> أنواع أنابيب'+(off?' · <b class="offc">'+off+'</b> غير متوفر':'')+(chg?' · <b>'+chg+'</b> معدّل أو مضاف':'');
+  var st="",cls="sync";
+  if(PUBLIC){st="نسخة الفروع — الأسعار المعتمدة";cls+=" ok";}
+  else if(S.local){st="الأسعار محفوظة على هذا الجهاز";cls+=" ok";}
+  else if(!S.db){st="عرض الأسعار الأصلية فقط";}
+  else if(S.slow&&!S.synced){st="تعذر الوصول للتعديلات المحفوظة";cls+=" warn";}
+  else if(!S.synced){st="جارٍ تحميل آخر التعديلات…";}
+  else{st="الأسعار محدّثة";cls+=" ok";}
+  el.sync.className=cls;el.sync.textContent=st;
+}
+
+function renderRack(){
+  var counts={};S.all.forEach(function(t){counts[t.t]=(counts[t.t]||0)+1;});
+  var names=Object.keys(counts).sort(function(a,b){return tubeOrder(a)-tubeOrder(b);});
+  if(S.tube!=="all"&&!counts[S.tube])S.tube="all";
+  var h='<button class="tchip" type="button" data-tube="all" aria-pressed="'+(S.tube==="all")+'"><span class="all-ico">'+glyph("Tube Sec",26)+glyph("Tube Hépariné",26)+glyph("Tube EDTA",26)+'</span><span class="tl"><b>كل الأنابيب</b></span><span class="cnt">'+S.all.length+'</span></button>';
+  names.forEach(function(n){
+    var m=tubeMeta(n);
+    h+='<button class="tchip" type="button" data-tube="'+esc(n)+'" aria-pressed="'+(S.tube===n)+'">'+glyph(n,30)+
+      '<span class="tl"><b dir="ltr">'+esc(n)+'</b><small>'+esc(m.ar+(m.hint?" · "+m.hint:""))+'</small></span><span class="cnt">'+counts[n]+'</span></button>';
+  });
+  el.rack.innerHTML=h;
+}
+
+function renderLetters(){
+  var set={};S.all.forEach(function(t){set[t.c]=1;});
+  var ls=Object.keys(set).sort(function(a,b){return coll.compare(a,b);});
+  if(S.letter!=="all"&&!set[S.letter])S.letter="all";
+  var h='<button class="lt" type="button" data-letter="all" aria-pressed="'+(S.letter==="all")+'" style="font-family:var(--font-ui)">الكل</button>';
+  ls.forEach(function(l){h+='<button class="lt" type="button" data-letter="'+esc(l)+'" aria-pressed="'+(S.letter===l)+'">'+esc(l)+'</button>';});
+  el.letters.innerHTML=h;
+}
+
+var PENCIL='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>';
+var BAN='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>';
+var TRASH='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 15H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>';
+
+function rowHtml(t){
+  var m=tubeMeta(t.t),sel=S.sel.has(t.key),p,edAttr,edCls;
+  if(S.edit){
+    p='<div class="pedit">'+
+      '<button class="ib step" type="button" data-act="dec" data-key="'+esc(t.key)+'" aria-label="إنقاص سعر '+esc(t.n)+'" title="إنقاص 50 دج">−</button>'+
+      '<label class="pin"><input class="pin-i" type="number" inputmode="numeric" min="0" step="50" value="'+(t.p||"")+'" placeholder="0" data-key="'+esc(t.key)+'" aria-label="سعر '+esc(t.n)+'"><span>دج</span></label>'+
+      '<button class="ib step" type="button" data-act="inc" data-key="'+esc(t.key)+'" aria-label="زيادة سعر '+esc(t.n)+'" title="زيادة 50 دج">+</button>'+
+      '<button class="ib" type="button" data-act="edit" data-key="'+esc(t.key)+'" aria-label="تعديل بيانات '+esc(t.n)+'" title="تعديل كل البيانات">'+PENCIL+'</button>'+
+      '<button class="ib na'+(t.na?' on':'')+'" type="button" data-act="na" data-key="'+esc(t.key)+'" aria-pressed="'+(!!t.na)+'" aria-label="'+(t.na?'إعادة توفير':'تعيين كغير متوفر')+' '+esc(t.n)+'" title="'+(t.na?'إعادة توفير التحليل':'تعيين التحليل كغير متوفر')+'">'+BAN+'</button>'+
+      '<button class="ib del" type="button" data-act="del" data-key="'+esc(t.key)+'" aria-label="حذف '+esc(t.n)+'" title="'+(t.custom?'حذف التحليل نهائياً':'حذف التحليل من القائمة')+'">'+TRASH+'</button>'+
+    '</div>';
+  }else{
+    edAttr=S.canEdit?' data-edit="'+esc(t.key)+'" title="اضغط لتعديل السعر"':'';
+    edCls=S.canEdit?' editable':'';
+    p=t.na?'<span class="pna" title="هذا التحليل غير متوفر حالياً">غير متوفر</span>':(t.p>0?'<span class="pv'+edCls+'"'+edAttr+'>'+fmt(t.p)+'</span><span class="pu">دج</span>':'<span class="pnone'+edCls+'"'+edAttr+'>غير مسعّر</span>');
+  }
+  var was=(!t.na&&t.edited&&t.base&&t.base.p!==t.p&&t.base.p>0)?'<span class="was" title="السعر الأصلي">'+fmt(t.base.p)+'</span>':'';
+  var badge=t.na?'<span class="badge off">غير متوفر</span>':(t.custom?'<span class="badge">جديد</span>':(t.edited?'<span class="badge">معدّل</span>':''));
+  return '<div class="row'+(sel?' sel':'')+(t.na?' na':'')+'" data-key="'+esc(t.key)+'">'+
+    '<div class="c-chk"><input class="chk" type="checkbox" data-key="'+esc(t.key)+'"'+(sel?' checked':'')+(t.na?' disabled':'')+' aria-label="اختيار '+esc(t.n)+'"></div>'+
+    '<div class="c-tube">'+glyph(t.t,34)+'<div class="tn"><b dir="ltr">'+esc(t.t)+'</b><small>'+esc(m.ar)+'</small></div></div>'+
+    '<div class="c-info"><div class="nm">'+esc(t.n)+'</div><div class="mt">'+(t.s?'<span class="code">'+esc(t.s)+'</span>':'')+(t.cat?'<span dir="ltr">'+esc(t.cat)+'</span>':'')+badge+'</div></div>'+
+    '<div class="c-p">'+was+p+'</div></div>';
+}
+
+function renderList(){
+  var a=view();
+  el.count.textContent="عرض "+a.length+" من "+S.all.length+" تحليل";
+  if(!a.length){
+    el.list.innerHTML='<div class="empty"><p>لا توجد نتائج مطابقة.</p><button class="btn" type="button" data-act="reset">مسح البحث والفلاتر</button></div>';
+  }else{
+    el.list.innerHTML=a.map(rowHtml).join("");
+  }
+  el.btnHidden.hidden=!(S.edit&&S.hidden.length);
+  el.btnHidden.textContent=(S.showHidden?"إخفاء":"عرض")+" التحاليل المخفية ("+S.hidden.length+")";
+  var hb=S.edit&&S.showHidden&&S.hidden.length;
+  el.hiddenBox.hidden=!hb;
+  if(hb){
+    el.hiddenBox.innerHTML=S.hidden.map(function(t){
+      return '<div class="hr"><span class="nm">'+esc(t.n)+'</span><button class="btn" type="button" data-act="restore" data-key="'+esc(t.key)+'" style="height:36px">استعادة</button></div>';
+    }).join("");
+  }
+  if(S.delKey){S.delKey=null;clearTimeout(S.delTimer);}
+}
+
+function basketText(sel){
+  var tot=0,lines=sel.map(function(t,i){tot+=t.p||0;return (i+1)+". "+t.n+" — "+(t.p?fmt(t.p)+" دج":"غير مسعّر")+" ("+t.t+")";});
+  return "RAED LAB — قائمة التحاليل\n\n"+lines.join("\n")+"\n\nالمجموع: "+fmt(tot)+" دج";
+}
+
+function renderBasket(){
+  var sel=S.all.filter(function(t){return S.sel.has(t.key)&&!t.na;});
+  var live=new Set(sel.map(function(t){return t.key;}));
+  S.sel.forEach(function(k){if(!live.has(k)&&!S.hidden.some(function(h){return h.key===k;}))S.sel.delete(k);});
+  document.body.classList.toggle("has-basket",sel.length>0);
+  el.basket.hidden=sel.length===0;
+  if(!sel.length){return;}
+  var tot=0,unp=0,tubes={};
+  sel.forEach(function(t){tot+=t.p||0;if(!t.p)unp++;tubes[t.t]=1;});
+  var tk=Object.keys(tubes).sort(function(a,b){return tubeOrder(a)-tubeOrder(b);});
+  el.basket.innerHTML='<div class="in">'+
+    '<div class="btot"><small>'+sel.length+' تحليل مختار</small><b>'+fmt(tot)+' دج</b>'+(unp?'<em>منها '+unp+' غير مسعّر</em>':'')+'</div>'+
+    '<div class="btubes" aria-label="الأنابيب المطلوبة">'+tk.map(function(n){return '<span class="bt">'+glyph(n,22)+'<span dir="ltr">'+esc(n)+'</span></span>';}).join("")+'</div>'+
+    '<div class="bacts">'+
+      '<button class="btn" type="button" data-act="copy">نسخ القائمة</button>'+
+      '<a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(basketText(sel))+'">واتساب</a>'+
+      '<button class="btn danger'+(S.confirmClear?' armed':'')+'" type="button" data-act="clear">'+(S.confirmClear?'تأكيد المسح':'مسح الاختيار')+'</button>'+
+    '</div></div>';
+}
+
+function renderAdmin(){
+  el.admin.hidden=!S.canEdit;
+  el.btnEdit.setAttribute("aria-pressed",String(S.edit&&S.canEdit));
+  el.btnEdit.textContent=S.edit?"إنهاء التعديل":"تعديل الأسعار";
+  el.btnAdd.hidden=!(S.canEdit&&S.edit);
+  el.btnSaveHtml.hidden=!(S.canEdit&&S.edit);
+  el.btnPublish.hidden=!(S.canEdit&&S.edit);
+  el.btnExport.hidden=!(S.canEdit&&S.edit);
+  el.btnImport.hidden=!(S.canEdit&&S.edit);
+  el.editNote.hidden=!(S.canEdit&&S.edit);
+  document.body.classList.toggle("editing",S.edit&&S.canEdit);
+}
+
+function renderAll(){
+  buildTests();
+  if(!S.canEdit)S.edit=false;
+  var dropped=false;
+  S.sel.forEach(function(k){
+    var t=S.all.find(function(x){return x.key===k;});
+    if(!t||t.na){S.sel.delete(k);dropped=true;}
+  });
+  if(dropped)savePrefs();
+  renderAdmin();renderFacts();renderRack();renderLetters();renderList();renderBasket();
+  if(hero.key){
+    var ht=S.all.find(function(t){return t.key===hero.key;});
+    if(!ht||ht.na)hideHero();
+  }
+}
+function scheduleRender(){
+  var a=document.activeElement;
+  if(a&&a.classList&&a.classList.contains("pin-i")){S.pending=true;return;}
+  var now=Date.now();
+  if(S.holdUntil&&now<S.holdUntil){
+    S.pending=true;
+    if(!S.holdTimer)S.holdTimer=setTimeout(function(){S.holdTimer=0;if(S.pending)scheduleRender();},(S.holdUntil-now)+30);
+    return;
+  }
+  S.pending=false;renderAll();
+}
+
+/* ---------- selection ---------- */
+function toggleSel(key,row){
+  var t=S.all.find(function(x){return x.key===key;});
+  if(t&&t.na){toast("هذا التحليل غير متوفر حالياً");return;}
+  var on=!S.sel.has(key);
+  if(on)S.sel.add(key);else S.sel.delete(key);
+  S.confirmClear=false;savePrefs();
+  if(row){row.classList.toggle("sel",on);var c=row.querySelector(".chk");if(c)c.checked=on;}
+  renderBasket();
+  if(on){if(t)showHero(t);}
+  else if(hero.key===key)hideHero();
+}
+function copyText(txt){
+  function fallback(){
+    var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
+    var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+    document.body.removeChild(ta);toast(ok?"تم نسخ القائمة":"تعذر النسخ، حدّد النص يدوياً");
+  }
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast("تم نسخ القائمة");},fallback);}
+    else fallback();
+  }catch(e){fallback();}
+}
+
+/* ---------- big colorful typing stage ---------- */
+var hero={key:null,timer:0,typeTimer:0,countRaf:0};
+
+function heroNameHtml(name){
+  var chars=Array.from(name),n=chars.length,h="",word="",i=0;
+  function flush(){if(word){h+='<span class="hw">'+word+'</span>';word="";}}
+  chars.forEach(function(ch){
+    var k=i++,hue=Math.round((k*360/Math.max(n,1)+12)%360);
+    if(/\s/.test(ch)){flush();h+='<span class="hsp"></span>';return;}
+    word+='<span class="hl" style="--i:'+k+';--h:'+hue+'deg">'+esc(ch)+'</span>';
+  });
+  flush();
+  return h;
+}
+function heroTick(t){
+  var reduced=!!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion:reduce)").matches);
+  var chars=Array.from(String(t.n||""));
+  var total=reduced?0:Math.min(chars.length,64)*34+400;
+  var tm=tubeMeta(t.t);
+  var price=t.na?'<span class="free off">غير متوفر</span>':(t.p>0?'<b data-count="'+t.p+'">'+(reduced?fmt(t.p):"0")+'</b><span class="cur">دج</span>':'<span class="free">غير مسعّر</span>');
+  var meta=[];
+  if(t.cat)meta.push('<span dir="ltr">'+esc(t.cat)+'</span>');
+  if(t.src)meta.push('<span dir="ltr">'+esc(t.src)+'</span>');
+  var sparks="",bubs="",i;
+  if(!reduced){
+    for(i=0;i<14;i++){
+      sparks+='<i class="hero-spark" style="--x:'+(6+Math.random()*88)+'%;--y:'+(24+Math.random()*58)+'%;--s:'+(4+Math.random()*7).toFixed(1)+'px;--h:'+Math.round(Math.random()*360)+'deg;--d:'+(0.15+Math.random()*0.75).toFixed(2)+'s"></i>';
+    }
+    for(i=0;i<6;i++){
+      bubs+='<i class="bub" style="--x:'+(33+Math.random()*34)+'%;--d:'+(2.1+Math.random()*2.1).toFixed(2)+'s;--dl:'+(Math.random()*2.2).toFixed(2)+'s;--s:'+(4+Math.random()*5).toFixed(1)+'px"></i>';
+    }
+  }
+  el.hero.innerHTML='<div class="hero-card" style="--hc:'+esc(tm.color||"#0A6C6A")+'"><div class="hero-in">'+
+    '<div class="hero-stage">'+
+      '<div class="hero-tube" aria-hidden="true"><span class="halo"></span>'+glyph(t.t,150)+bubs+'</div>'+
+      '<div class="hero-copy">'+
+        '<div class="hero-top">'+
+          '<span class="code" dir="ltr">'+esc(t.s||"RAED")+'</span>'+
+          '<span dir="ltr">'+esc(t.t)+'</span>'+
+          '<span>'+esc(tm.ar)+'</span>'+
+        '</div>'+
+        '<div class="hero-name'+(chars.length>32?' long':'')+(reduced?' done':'')+'">'+heroNameHtml(String(t.n||""))+'<span class="hero-caret" aria-hidden="true"></span></div>'+
+        '<div class="hero-foot">'+
+          '<div><div class="hero-price">'+price+'</div><div class="hero-meta">'+meta.join("")+'</div></div>'+
+          '<div class="hero-acts">'+
+            '<button class="hero-btn" type="button" data-h="close" aria-label="إغلاق">إغلاق</button>'+
+          '</div>'+
+        '</div>'+
+      '</div>'+
+    '</div>'+sparks+
+  '</div></div>';
+  el.hero.hidden=false;
+  document.body.classList.add("has-hero");
+  var nameEl=el.hero.querySelector(".hero-name");
+  if(!reduced){
+    hero.typeTimer=setTimeout(function(){nameEl.classList.add("done");},total);
+    var out=el.hero.querySelector("[data-count]"),target=t.p||0;
+    if(out&&target>0){
+      var t0=null,step=function(ts){
+        if(t0===null)t0=ts;
+        var k=Math.min(1,(ts-t0)/900);
+        out.textContent=fmt(Math.round(target*(1-Math.pow(1-k,3))));
+        if(k<1)hero.countRaf=requestAnimationFrame(step);
+      };
+      hero.countRaf=requestAnimationFrame(step);
+    }
+  }
+}
+function scheduleHeroHide(ms){
+  clearTimeout(hero.timer);
+  hero.timer=setTimeout(hideHero,ms);
+}
+function showHero(t){
+  if(!t)return;
+  hero.key=t.key;
+  clearTimeout(hero.timer);clearTimeout(hero.typeTimer);cancelAnimationFrame(hero.countRaf);
+  heroTick(t);
+  scheduleHeroHide(6000);
+}
+function hideHero(){
+  clearTimeout(hero.timer);clearTimeout(hero.typeTimer);cancelAnimationFrame(hero.countRaf);
+  hero.key=null;el.hero.hidden=true;el.hero.innerHTML="";
+  document.body.classList.remove("has-hero");
+}
+el.hero.addEventListener("click",function(e){
+  var b=e.target.closest("[data-h]");if(!b)return;
+  if(b.getAttribute("data-h")==="close")hideHero();
+});
+el.hero.addEventListener("pointermove",function(e){
+  var card=el.hero.querySelector(".hero-in");if(!card)return;
+  var r=card.getBoundingClientRect();
+  card.style.setProperty("--mx",(e.clientX-r.left)+"px");
+  card.style.setProperty("--my",(e.clientY-r.top)+"px");
+});
+el.hero.addEventListener("pointerenter",function(){clearTimeout(hero.timer);});
+el.hero.addEventListener("pointerleave",function(){if(hero.key)scheduleHeroHide(2600);});
+
+/* ---------- saving ---------- */
+var queues={};
+function enqueue(key,fn){
+  var p=(queues[key]||Promise.resolve()).catch(function(){}).then(fn);
+  queues[key]=p;return p;
+}
+function handleErr(e){
+  if(e&&e.code==="invalid_argument"){
+    S.canEdit=false;S.edit=false;toast("ليست لديك صلاحية تعديل الأسعار");
+  }else if(e&&e.code==="quota_exceeded"){toast("تم بلوغ الحد الأقصى للبيانات المحفوظة");}
+  else{toast("تعذر الحفظ، حاول مرة أخرى");}
+  scheduleRender();
+}
+function saveTest(t,ch){
+  if(PUBLIC)return Promise.reject({code:"readonly"});
+  if(!S.db){toast("التعديل غير متاح حالياً");return Promise.reject({code:"unavailable"});}
+  var ref=S.db.collection("tests").doc(t.key);
+  return enqueue(t.key,function(){
+    var cur=S.ov[t.key]||(t.custom?{kind:"custom"}:{kind:"base",baseId:t.base.id});
+    var next={};Object.keys(cur).forEach(function(k){next[k]=cur[k];});
+    Object.keys(ch).forEach(function(k){next[k]=ch[k];});
+    if(!next.hidden)delete next.hidden;
+    if(t.custom){
+      if(!next.na)delete next.na;
+    }else{
+      var baseNA=t.base&&t.base.na?1:0;
+      if((next.na?1:0)===baseNA)delete next.na;
+    }
+    if(!t.custom){
+      FIELDS.forEach(function(f){if(next[f]!==undefined&&next[f]===t.base[f])delete next[f];});
+      var any=FIELDS.some(function(f){return next[f]!==undefined;})||next.hidden||next.na!==undefined;
+      if(!any)return ref.delete();
+    }
+    next.u=Date.now();
+    return ref.set(next);
+  });
+}
+function flashRow(key){
+  var row=el.list.querySelector('.row[data-key="'+key+'"]');
+  if(!row)return;
+  row.classList.remove("flash");void row.offsetWidth;row.classList.add("flash");
+  setTimeout(function(){row.classList.remove("flash");},760);
+}
+function savePrice(key,val,quiet){
+  var t=S.all.find(function(x){return x.key===key;});if(!t)return Promise.resolve();
+  var p=Math.max(0,Math.round(+val||0));
+  if(p===t.p){return Promise.resolve();}
+  var old=t.p;t.p=p;renderBasket();
+  return saveTest(t,{p:p}).then(function(){
+    if(!quiet)toast("تم حفظ السعر: "+(p?fmt(p)+" دج":"غير مسعّر"));
+    flashRow(key);
+  },function(err){
+    t.p=old;renderBasket();handleErr(err);
+  });
+}
+function stepPrice(key,delta){
+  var t=S.all.find(function(x){return x.key===key;});if(!t)return;
+  var input=el.list.querySelector('.row[data-key="'+key+'"] .pin-i');
+  var cur=input?Math.max(0,Math.round(+input.value||0)):(t.p||0);
+  var p=Math.max(0,cur+delta);
+  if(input)input.value=p;
+  savePrice(key,p);
+}
+function toggleNA(key){
+  var t=S.all.find(function(x){return x.key===key;});if(!t)return;
+  var on=!t.na;
+  t.na=on;
+  if(on){
+    if(S.sel.delete(key))savePrefs();
+    if(hero.key===key)hideHero();
+  }
+  renderFacts();renderList();renderBasket();
+  saveTest(t,{na:on?1:0}).then(function(){
+    toast(on?"تم تعيين التحليل كغير متوفر":"تم إعادة توفير التحليل");
+    flashRow(key);
+  },function(err){
+    t.na=!on;renderFacts();renderList();renderBasket();handleErr(err);
+  });
+}
+function disarmDel(){
+  clearTimeout(S.delTimer);
+  if(S.delKey){
+    var t=S.all.find(function(x){return x.key===S.delKey;});
+    var b=el.list.querySelector('.row[data-key="'+S.delKey+'"] [data-act="del"]');
+    if(b){b.classList.remove("armed");b.title=t&&t.custom?"حذف التحليل نهائياً":"حذف التحليل من القائمة";}
+  }
+  S.delKey=null;
+}
+function requestDelete(key){
+  var t=S.all.find(function(x){return x.key===key;});if(!t)return;
+  if(S.delKey!==key){
+    disarmDel();
+    S.delKey=key;
+    var b=el.list.querySelector('.row[data-key="'+key+'"] [data-act="del"]');
+    if(b){b.classList.add("armed");b.title="اضغط مرة أخرى للتأكيد";}
+    toast(t.custom?"اضغط مرة أخرى لحذف التحليل نهائياً":"اضغط مرة أخرى لحذف التحليل من القائمة");
+    S.delTimer=setTimeout(disarmDel,4000);
+    return;
+  }
+  disarmDel();
+  var pr=t.custom?enqueue(t.key,function(){return S.db.collection("tests").doc(t.key).delete();}):saveTest(t,{hidden:true});
+  pr.then(function(){
+    if(t.custom)toast("تم حذف التحليل نهائياً");
+    else toast("تم حذف التحليل — يمكن استعادته من «عرض التحاليل المخفية»");
+  },handleErr);
+}
+function focusNextPrice(input,dir){
+  var all=Array.prototype.slice.call(el.list.querySelectorAll(".pin-i"));
+  var i=all.indexOf(input),next=all[i+(dir||1)];
+  if(next){next.focus();next.select();}
+}
+function exportPrices(){
+  var data={app:"RAED LAB",version:1,exportedAt:new Date().toISOString(),tests:S.ov};
+  try{
+    var blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json;charset=utf-8"});
+    var url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download="raedlab-prices-"+new Date().toISOString().slice(0,10)+".json";
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url);},1500);
+    toast("تم تصدير نسخة من الأسعار");
+  }catch(e){toast("تعذر إنشاء ملف التصدير");}
+}
+function importPrices(file){
+  if(!S.db){toast("الاستيراد غير متاح حالياً");return;}
+  var r=new FileReader();
+  r.onload=function(){
+    var data;
+    try{data=JSON.parse(String(r.result));}catch(e){toast("الملف غير صالح");return;}
+    var tests=data&&data.tests?data.tests:data;
+    if(!tests||typeof tests!=="object"||Array.isArray(tests)){toast("الملف غير صالح");return;}
+    var keys=Object.keys(tests).filter(function(k){return tests[k]&&typeof tests[k]==="object";});
+    if(!keys.length){toast("لا توجد أسعار في الملف");return;}
+    if(!window.confirm("سيتم استيراد "+keys.length+" سعر من الملف. هل تريد المتابعة؟"))return;
+    var chain=Promise.resolve();
+    keys.forEach(function(k){chain=chain.then(function(){return S.db.collection("tests").doc(k).set(tests[k]);});});
+    chain.then(function(){toast("تم استيراد "+keys.length+" سعر");},handleErr);
+  };
+  r.onerror=function(){toast("تعذر قراءة الملف");};
+  r.readAsText(file);
+}
+function buildSnapshot(isPublic){
+  var src=window.__RAED_HTML__||("<!doctype html>\n"+document.documentElement.outerHTML);
+  if(!/var BASE = \[[\s\S]*?\];/.test(src))return "";
+  var nextId=100000;
+  S.all.forEach(function(t){if(typeof t.id==="number"&&t.id>=nextId)nextId=t.id+1;});
+  var vals={};
+  Array.prototype.forEach.call(el.list.querySelectorAll(".pin-i"),function(i){
+    vals[i.getAttribute("data-key")]=Math.max(0,Math.round(+i.value||0));
+  });
+  var nextBase=S.all.map(function(t){
+    var id=typeof t.id==="number"?t.id:nextId++;
+    var o={id:id,c:t.c,n:t.n,s:t.s,p:vals[t.key]!==undefined?vals[t.key]:t.p,t:t.t,cat:t.cat,src:t.src};
+    if(t.na)o.na=1;
+    return o;
+  });
+  var json=JSON.stringify(nextBase).replace(/<\/script/gi,"<\\/script");
+  var newBuild=(isPublic?"pub-":"b")+Date.now().toString(36);
+  src=src.replace(/var BASE = \[[\s\S]*?\];/,"var BASE = "+json+";");
+  src=src.replace(/var BUILD = "[^"]*";/,'var BUILD = "'+newBuild+'";');
+  if(isPublic){
+    if(src.indexOf("var PUBLIC = false;")<0)return "";
+    src=src.replace("var PUBLIC = false;","var PUBLIC = true;");
+  }
+  return src;
+}
+function saveHtmlFile(src,name,msg){
+  try{
+    var blob=new Blob([src],{type:"text/html;charset=utf-8"});
+    var url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download=name;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url);},1500);
+    toast(msg);
+  }catch(e){toast("تعذر إنشاء الملف");}
+}
+function downloadHtml(){
+  var src=buildSnapshot(false);
+  if(!src){toast("تعذر تجهيز الملف، استخدم «تصدير الأسعار»");return;}
+  saveHtmlFile(src,"أسعار تحاليل RAED LAB - نسخة محدّثة.html","تم تجهيز نسخة HTML — استبدل بها الملف الأصلي");
+}
+function downloadPublic(){
+  var src=buildSnapshot(true);
+  if(!src){toast("تعذر تجهيز نسخة الفروع");return;}
+  saveHtmlFile(src,"أسعار تحاليل RAED LAB - نسخة الفروع.html","تم تجهيز نسخة الفروع — بدون تعديل الأسعار");
+}
+
+/* ---------- modal ---------- */
+function openModal(key){
+  var t=key?S.all.find(function(x){return x.key===key;}):null;
+  S.m={key:key,t:t,confirm:false};
+  var v=t||{n:"",s:"",p:"",t:"Tube Sec",cat:"",src:""};
+  var keys=TUBE_KEYS.slice();if(keys.indexOf(v.t)<0)keys.push(v.t);
+  var opts=keys.map(function(k){return '<option value="'+esc(k)+'"'+(k===v.t?' selected':'')+'>'+esc(k+" — "+tubeMeta(k).ar)+'</option>';}).join("");
+  el.panel.innerHTML='<h2 id="mTitle">'+(t?"تعديل التحليل":"إضافة تحليل جديد")+'</h2>'+
+  '<form id="mForm" novalidate>'+
+    '<div class="fld"><label for="fN">اسم التحليل</label><input id="fN" dir="ltr" autocomplete="off" value="'+esc(v.n)+'"></div>'+
+    '<div class="two">'+
+      '<div class="fld"><label for="fS">الرمز المختصر</label><input id="fS" dir="ltr" autocomplete="off" value="'+esc(v.s)+'"></div>'+
+      '<div class="fld"><label for="fP">السعر (دج)</label><input id="fP" type="number" inputmode="numeric" min="0" step="50" dir="ltr" value="'+(v.p||"")+'"></div>'+
+    '</div>'+
+    '<div class="fld"><label for="fT">الأنبوب المطلوب</label><div class="tsel"><span id="fTg">'+glyph(v.t,34)+'</span><select id="fT">'+opts+'</select></div></div>'+
+    '<div class="two">'+
+      '<div class="fld"><label for="fC">الفئة</label><input id="fC" dir="ltr" autocomplete="off" placeholder="Biochimie sanguine" value="'+esc(v.cat)+'"></div>'+
+      '<div class="fld"><label for="fR">نوع العينة</label><input id="fR" dir="ltr" autocomplete="off" placeholder="Serum/Plasma" value="'+esc(v.src)+'"></div>'+
+    '</div>'+
+    '<label class="nafld"><input id="fNA" type="checkbox"'+(v.na?' checked':'')+'><span>هذا التحليل غير متوفر حالياً</span></label>'+
+    '<p class="err" id="mErr" role="alert" hidden></p>'+
+    '<div class="acts"><button class="btn primary" type="submit">حفظ</button><button class="btn" type="button" data-m="cancel">إلغاء</button><span class="sp"></span>'+
+      (t&&t.edited?'<button class="btn" type="button" data-m="reset">استعادة القيم الأصلية</button>':'')+
+      (t?'<button class="btn danger" type="button" data-m="del" id="mDel">'+(t.custom?'حذف التحليل':'إخفاء من القائمة')+'</button>':'')+
+    '</div></form>';
+  el.modal.hidden=false;
+  setTimeout(function(){var f=$("fN");if(f)f.focus();},30);
+}
+function closeModal(){el.modal.hidden=true;el.panel.innerHTML="";S.m=null;}
+function modalErr(msg){var e=$("mErr");e.textContent=msg;e.hidden=false;}
+
+el.modal.addEventListener("click",function(e){
+  if(e.target===el.modal){closeModal();return;}
+  var b=e.target.closest("[data-m]");if(!b||!S.m)return;
+  var act=b.getAttribute("data-m"),t=S.m.t;
+  if(act==="cancel")closeModal();
+  else if(act==="del"&&t){
+    if(!S.m.confirm){S.m.confirm=true;b.classList.add("armed");b.textContent="تأكيد "+(t.custom?"الحذف":"الإخفاء");return;}
+    var pr=t.custom?enqueue(t.key,function(){return S.db.collection("tests").doc(t.key).delete();}):saveTest(t,{hidden:true});
+    pr.then(function(){closeModal();toast(t.custom?"تم حذف التحليل":"تم إخفاء التحليل");},handleErr);
+  }else if(act==="reset"&&t&&!t.custom){
+    enqueue(t.key,function(){return S.db.collection("tests").doc(t.key).delete();}).then(function(){closeModal();toast("تمت استعادة القيم الأصلية");},handleErr);
+  }
+});
+el.modal.addEventListener("change",function(e){
+  if(e.target.id==="fT")$("fTg").innerHTML=glyph(e.target.value,34);
+});
+el.modal.addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=$("fN").value.trim();
+  if(!n){modalErr("اكتب اسم التحليل أولاً.");$("fN").focus();return;}
+  var vals={n:n,s:$("fS").value.trim(),p:Math.max(0,Math.round(+$("fP").value||0)),t:$("fT").value,cat:$("fC").value.trim(),src:$("fR").value.trim(),na:$("fNA").checked?1:0};
+  var t=S.m.t,pr;
+  if(t){pr=saveTest(t,vals);}
+  else{
+    if(!S.db){modalErr("التعديل غير متاح حالياً.");return;}
+    var id="c"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+    vals.kind="custom";vals.c=firstLetter(n);vals.u=Date.now();
+    pr=S.db.collection("tests").doc(id).set(vals);
+  }
+  pr.then(function(){closeModal();toast(t?"تم حفظ التعديل":"تمت إضافة التحليل");},handleErr);
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&!el.modal.hidden)closeModal();
+});
+
+/* ---------- events ---------- */
+el.q.addEventListener("input",function(){S.q=el.q.value;renderList();});
+el.sort.addEventListener("change",function(){S.sort=el.sort.value;renderList();});
+el.rack.addEventListener("click",function(e){var b=e.target.closest("[data-tube]");if(!b)return;S.tube=b.getAttribute("data-tube");renderRack();renderList();});
+el.letters.addEventListener("click",function(e){var b=e.target.closest("[data-letter]");if(!b)return;S.letter=b.getAttribute("data-letter");renderLetters();renderList();});
+el.btnEdit.addEventListener("click",function(){
+  S.edit=!S.edit;savePrefs();
+  if(S.edit)hideHero();
+  renderAdmin();renderList();
+});
+el.btnAdd.addEventListener("click",function(){openModal(null);});
+el.btnSaveHtml.addEventListener("click",downloadHtml);
+el.btnPublish.addEventListener("click",downloadPublic);
+el.btnExport.addEventListener("click",exportPrices);
+el.btnImport.addEventListener("click",function(){el.importFile.value="";el.importFile.click();});
+el.importFile.addEventListener("change",function(){
+  var f=el.importFile.files&&el.importFile.files[0];
+  if(f)importPrices(f);
+});
+el.btnHidden.addEventListener("click",function(){S.showHidden=!S.showHidden;renderList();});
+el.hiddenBox.addEventListener("click",function(e){
+  var b=e.target.closest('[data-act="restore"]');if(!b)return;
+  var t=S.hidden.find(function(x){return x.key===b.getAttribute("data-key");});
+  if(t)saveTest(t,{hidden:false}).then(function(){toast("تمت استعادة التحليل");},handleErr);
+});
+el.list.addEventListener("click",function(e){
+  var reset=e.target.closest('[data-act="reset"]');
+  if(reset){S.q="";el.q.value="";S.tube="all";S.letter="all";renderRack();renderLetters();renderList();return;}
+  var dec=e.target.closest('[data-act="dec"]');
+  if(dec){stepPrice(dec.getAttribute("data-key"),-50);return;}
+  var inc=e.target.closest('[data-act="inc"]');
+  if(inc){stepPrice(inc.getAttribute("data-key"),50);return;}
+  var ed=e.target.closest('[data-act="edit"]');
+  if(ed){openModal(ed.getAttribute("data-key"));return;}
+  var del=e.target.closest('[data-act="del"]');
+  if(del){requestDelete(del.getAttribute("data-key"));return;}
+  var na=e.target.closest('[data-act="na"]');
+  if(na){toggleNA(na.getAttribute("data-key"));return;}
+  var pe=e.target.closest("[data-edit]");
+  if(pe){
+    S.edit=true;savePrefs();hideHero();renderAdmin();renderList();
+    var key=pe.getAttribute("data-edit");
+    var inp=el.list.querySelector('.row[data-key="'+key+'"] .pin-i');
+    if(inp){inp.focus();inp.select();}
+    return;
+  }
+  if(e.target.closest(".chk")||e.target.closest(".pin"))return;
+  if(S.edit)return;
+  var row=e.target.closest(".row");if(row)toggleSel(row.getAttribute("data-key"),row);
+});
+el.list.addEventListener("pointerdown",function(){S.holdUntil=Date.now()+450;});
+el.list.addEventListener("input",function(e){
+  var p=e.target.closest(".pin-i");if(!p)return;
+  clearTimeout(p._saveT);
+  p._saveT=setTimeout(function(){
+    if(p.isConnected&&document.activeElement===p)savePrice(p.getAttribute("data-key"),p.value,true);
+  },850);
+});
+el.list.addEventListener("change",function(e){
+  var c=e.target.closest(".chk");
+  if(c){var row=c.closest(".row");toggleSel(c.getAttribute("data-key"),row);return;}
+  var p=e.target.closest(".pin-i");
+  if(p){clearTimeout(p._saveT);savePrice(p.getAttribute("data-key"),p.value);}
+});
+el.list.addEventListener("keydown",function(e){
+  var p=e.target;
+  if(!p.classList||!p.classList.contains("pin-i"))return;
+  if(e.key==="Enter"){
+    e.preventDefault();
+    clearTimeout(p._saveT);
+    savePrice(p.getAttribute("data-key"),p.value,true);
+    focusNextPrice(p,1);
+    return;
+  }
+  if(e.key==="ArrowUp"||e.key==="ArrowDown"){
+    e.preventDefault();
+    var step=e.shiftKey?500:50;
+    var v=Math.max(0,Math.round((+p.value||0)+(e.key==="ArrowUp"?step:-step)));
+    p.value=v;
+    clearTimeout(p._saveT);
+    p._saveT=setTimeout(function(){if(p.isConnected)savePrice(p.getAttribute("data-key"),v,true);},500);
+    return;
+  }
+  if(e.key==="Escape"){
+    var t=S.all.find(function(x){return x.key===p.getAttribute("data-key");});
+    if(t)p.value=t.p||"";
+    p.blur();
+  }
+});
+el.list.addEventListener("focusout",function(){
+  setTimeout(function(){if(S.pending)scheduleRender();},0);
+});
+el.basket.addEventListener("click",function(e){
+  var b=e.target.closest("[data-act]");if(!b)return;
+  var act=b.getAttribute("data-act");
+  if(act==="copy"){copyText(basketText(S.all.filter(function(t){return S.sel.has(t.key);})));}
+  else if(act==="clear"){
+    if(!S.confirmClear){S.confirmClear=true;renderBasket();setTimeout(function(){if(S.confirmClear){S.confirmClear=false;renderBasket();}},3500);return;}
+    S.sel.clear();S.confirmClear=false;savePrefs();hideHero();renderList();renderBasket();
+  }
+});
+
+/* ---------- boot ---------- */
+function startSync(){
+  var timer=setTimeout(function(){if(!S.synced){S.slow=true;renderFacts();}},10000);
+  S.db.collection("tests").onSnapshot(function(snap){
+    var ov={};snap.docs.forEach(function(d){ov[d.id]=d.data();});
+    S.ov=ov;
+    if(!snap.metadata.fromCache){S.synced=true;S.slow=false;clearTimeout(timer);}
+    scheduleRender();
+  },function(){S.slow=true;clearTimeout(timer);renderFacts();});
+}
+async function boot(){
+  if(!PUBLIC)loadPrefs();else{S.edit=false;S.canEdit=false;}
+  renderMark();renderAll();
+  if(PUBLIC){
+    S.db=null;S.local=false;S.synced=true;S.slow=false;
+    renderAll();return;
+  }
+  var c=window.claude;
+  if(!c||!c.use){
+    S.local=true;S.db=makeLocalDB();S.canEdit=true;S.synced=true;S.slow=false;
+    renderAll();startSync();return;
+  }
+  try{S.db=await c.use("db");}catch(e){S.db=null;}
+  if(!S.db){
+    S.local=true;S.db=makeLocalDB();S.canEdit=true;S.synced=true;S.slow=false;
+    renderAll();startSync();return;
+  }
+  var user=null;try{user=await c.use("user");}catch(e){}
+  var ce=true;
+  if(user&&typeof user.canEdit==="function"){try{ce=await user.canEdit();}catch(e){ce=true;}}
+  S.canEdit=ce!==false;
+  renderAll();startSync();
+}
+try{window.__RAED_HTML__="<!doctype html>\n"+document.documentElement.outerHTML;}catch(e){}
+boot();
+})();
+</script></body></html>
