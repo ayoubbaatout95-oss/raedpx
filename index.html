@@ -118,8 +118,8 @@ select{
 .linkbtn{background:none;border:0;color:var(--accent);font-weight:700;font-size:13.5px;cursor:pointer;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
 .list{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
 .row,.lhead{
-  display:grid;grid-template-columns:36px 200px minmax(0,1fr) 286px;
-  grid-template-areas:"chk tube info pcell";gap:0 14px;align-items:center;padding:10px 14px;
+  display:grid;grid-template-columns:36px minmax(0,1fr) 200px 286px;
+  grid-template-areas:"chk info tube pcell";gap:0 14px;align-items:center;padding:10px 14px;
 }
 .row{border-top:1px solid var(--line);cursor:pointer}
 .row:first-child{border-top:0}
@@ -128,8 +128,8 @@ select{
 .editing .row{cursor:default}
 .lhead{background:var(--surface-2);font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.03em;padding-block:8px}
 .c-chk{grid-area:chk;display:flex}
-.c-tube{grid-area:tube;display:flex;align-items:center;gap:10px;min-width:0}
 .c-info{grid-area:info;min-width:0}
+.c-tube{grid-area:tube;display:flex;align-items:center;gap:10px;min-width:0}
 .c-p{grid-area:pcell;display:flex;align-items:center;justify-content:flex-end;gap:8px}
 input[type="checkbox"]{width:20px;height:20px;accent-color:var(--accent);cursor:pointer;margin:0}
 .tn{min-width:0}
@@ -430,8 +430,8 @@ body.has-hero.has-basket{padding-bottom:330px}
   <div class="list" id="listWrap">
     <div class="lhead" aria-hidden="true">
       <span style="grid-area:chk"></span>
-      <span style="grid-area:tube">الأنبوب المطلوب</span>
       <span style="grid-area:info">التحليل</span>
+      <span style="grid-area:tube">الأنبوب المطلوب</span>
       <span style="grid-area:pcell;text-align:end">السعر</span>
     </div>
     <div id="list"></div>
